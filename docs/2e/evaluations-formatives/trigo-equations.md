@@ -1,7 +1,7 @@
 % Copyright 2026 Caroline Blank <caro@c-space.org>
 % SPDX-License-Identifier: CC-BY-NC-SA-4.0
 
-# Fonction et équations trigonométriques
+# Trigonométrie 2
 
 ```{include} /_import/informatique/_include/entete-examen.export.md
 ```
@@ -12,7 +12,7 @@ Calculatrice et formulaires et tables autorisés.**
 ```
 ---
 
-## Question {nump}`question`{points}`4`
+## Question {nump}`question`{points}`5`
 
 La fonction $\cos(x)$ est représentée ci-dessous.
 
@@ -64,7 +64,7 @@ render.exCosSol = el => {
 };
 </script>
 
-## Question {nump}`question`{points}`24`
+## Question {nump}`question`{points}`12`
 
 Résolvez les équations suivantes (solutions exactes).
 
@@ -159,6 +159,101 @@ Résolvez les équations suivantes (solutions exactes).
     ```
 
     $S = \{\dfrac{\pi}{6} + k \cdot 2\pi | k \in \mathbb{Z}\} \cup \{\dfrac{5\pi}{6} + k \cdot 2\pi | k \in \mathbb{Z}\} \cup \{-\dfrac{\pi}{2} + k \cdot 2\pi | k \in \mathbb{Z}\}$
+`````
+
+## Question {nump}`question`{points}`8`
+
+Déterminez la longueur $x$ dans la figure ci-dessous.
+
+```{jsxgraph} triangles4Exa
+:style: width: 50%; border: none;
+```
+
+<script type="module">
+const {attrs, initBoard, JXG, render} = await tdoc.import('jsxgraph.js');
+render.triangles4Exa = el => {
+  return initBoard(el, [attrs.print, {
+    boundingbox: [-2, 5.5, 9, -1],
+    axis: false, grid: false,
+    defaults: {
+      segment: {strokeColor: JXG.palette.black, strokeWidth: 1},
+      line: {strokeColor: JXG.palette.black, strokeWidth: 1},
+      point: {size: 0, withLabel: true},
+      angle: {
+        strokeColor: JXG.palette.black, fillColor: JXG.palette.black,
+        radius: 0.7,
+        fillOpacity: 0.2, strokeWidth: 1,
+        label: {
+          strokeColor: JXG.palette.black, anchorX: 'middle', anchorY: 'middle',
+        },
+      },
+    },
+  }], board => {
+    const A = board.create('point', [0, 0], {
+      name: '\\(A\\)',
+      label: {anchorX: 'right', anchorY: 'middle', offset: [-3,0]},
+    });
+    const B = board.create('point', [8, 0], {
+      name: '\\(B\\)',
+      label: {anchorX: 'left', anchorY: 'middle', offset: [3,0]},
+    });
+    const C = board.create('point', [0, 5], {
+      name: '\\(C\\)',
+      label: {anchorX: 'right', anchorY: 'middle', offset: [-3,0]},
+    });
+    const D = board.create('point', [0, 3], {
+      name: '\\(D\\)',
+      label: {anchorX: 'right', anchorY: 'middle', offset: [-3,0]},
+    });
+    const P = board.create('point', [0, 2], {visible: false});
+    const AB = board.create('segment', [A, B], {
+      name: '\\(200\\)', withLabel: true,
+      label: {anchorX: 'middle', anchorY: 'top', offset: [0,-3]},
+    });
+    const y = board.create('parallel', [AB, P], {visible:false});
+    const BC = board.create('segment', [B, C]);
+    const E = board.create('intersection', [y, BC, 0], {
+      name: '\\(E\\)',
+      label: {anchorX: 'left', anchorY: 'middle', offset: [5,5]},
+    });
+    board.create('segment', [A, D], {
+      name: '\\(80\\)', withLabel: true,
+      label: {anchorX: 'right', anchorY: 'middle', offset: [-5,0]},
+    });
+    board.create('segment', [C, D]);
+    board.create('segment', [A, E], {
+      name: '\\(140\\)', withLabel: true,
+      label: {anchorX: 'middle', anchorY: 'middle', offset: [-15,7]},
+    });
+    board.create('segment', [D, E], {
+      name: '\\(120\\)', withLabel: true,
+      label: {anchorX: 'middle', anchorY: 'middle', offset: [-15,12]},
+    });
+    board.create('segment', [B, E], {
+      name: '\\(110\\)', withLabel: true,
+      label: {anchorX: 'middle', anchorY: 'middle', offset: [15,5]},
+    });
+    board.create('segment', [C, E], {
+      name: '\\(x\\)', withLabel: true,
+      label: {anchorX: 'middle', anchorY: 'middle', offset: [15,5]},
+    });
+  });
+};
+</script>
+
+`````{solution}
+Thm du cosinus pour calculer $\epsilon_1$:<br>
+$200^2=140^2+110^2-2 \cdot 140 \cdot 110 \cdot \cos(\epsilon_1)$<br>
+$\epsilon_1 = \arccos\left(\dfrac{140^2+110^2-200^2}{2 \cdot 140 \cdot 110}\right) = \arccos(-0.27) = 105.63^\circ$<br>
+Thm du cosinus pour calculer $\epsilon_2$:<br>
+$\epsilon_2 = \arccos\left(\dfrac{140^2+120^2-80^2}{2 \cdot 140 \cdot 120}\right) = \arccos(0.82) = 34.77^\circ$<br>
+$\epsilon_3 = 180^\circ - 105.63^\circ - 34.77^\circ = 39.59^\circ$<br>
+Thm du cosinus pour calculer $\delta_1$:<br>
+$\delta_1 = \arccos\left(\dfrac{80^2+120^2-140^2}{2 \cdot 80 \cdot 120}\right) = \arccos(0.0625) = 86.42^\circ$<br>
+$\delta_2 = 180^\circ - 86.42^\circ = 93.58^\circ$<br>
+$\gamma = 180^\circ - 39.59^\circ - 93.58^\circ = 46.82^\circ$<br>
+Thm du sinus: $\dfrac{120}{\sin(46.82^\circ)}=\dfrac{y}{\sin(39.59^\circ)}=\dfrac{x}{\sin(93.58^\circ)}$<br>
+$\implies x = \dfrac{120 \cdot \sin(93.58^\circ)}{\sin(46.82^\circ)} = 164.24$<br>
 `````
 
 
