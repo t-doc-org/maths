@@ -59,7 +59,7 @@ résoudre une équation. Mais il y a deux différences importantes:
     2x & <  5  &|& :2  \\
     x & <  \dfrac{5}{2} &&  \\
     $$
-    $S = ]-\infty; \dfrac{5}{2}[$
+    $S = \left]-\infty; \dfrac{5}{2}\right[$
 2.  Pour résoudre $4x + 2  \leq  8x-3$, il faut isoler le $x$ dans un des
     membres de l'inéquation.
     $$
@@ -69,7 +69,7 @@ résoudre une équation. Mais il y a deux différences importantes:
     x & \:{\color{red}\geq} \: \dfrac{-5}{-4} &&  \\
     x & \geq \dfrac{5}{4} &&  \\
     $$
-    $S = [\dfrac{5}{4}; +\infty[$
+    $S = \left[\dfrac{5}{4}; +\infty\right[$
 ```
 
 ```{container}
@@ -103,7 +103,7 @@ ou **impossibles**:
 # Exemple {num2}`exemple`
 
 {.lower-alpha-paren}
-1.  Pour résoudre $5 \leq  \dfrac{4+3x}{2} \leq 1$, il faut isoler le $x$
+1.  Pour résoudre $-5 \leq  \dfrac{4+3x}{2} \leq 1$, il faut isoler le $x$
     dans le membre du milieu de l'inéquation.
     $$
     -5 & \leq  \dfrac{4+3x}{2} & \leq & \: 1 \qquad \qquad &|& \text{même dénominateur} \\
@@ -112,7 +112,7 @@ ou **impossibles**:
     -14 & \leq  3x & \leq & -2 &|& :3 \\
     -\dfrac{14}{3} & \leq  x & \leq & -\dfrac{2}{3} \\
     $$
-    $S = [-\dfrac{14}{3}; -\dfrac{2}{3}]$
+    $S = \left[-\dfrac{14}{3}; -\dfrac{2}{3}\right]$
 2.  Pour résoudre $-3 \leq \dfrac{1-2x}{4} < 7$, il faut isoler le $x$ dans le
     membre du milieu de l'inéquation.
     $$
@@ -121,7 +121,7 @@ ou **impossibles**:
     -13 & \leq -2x & < & \: 27  &|& {\color{red}:(-2)} \\
     \dfrac{13}{2} &\:{\color{red}\geq} \:  x & {\color{red}>} & -\dfrac{27}{2} \\
     $$
-    $S = ]-\dfrac{27}{2};\dfrac{13}{2}]$
+    $S = \left]-\dfrac{27}{2};\dfrac{13}{2}\right]$
 ```
 
 ```{container} frame instructor noprint
@@ -214,12 +214,6 @@ Résolvez les problèmes suivants à l'aide d'inéquations du 1<sup>er</sup> deg
     train Sierre Sion aller-retour coûte CHF $10.80.-$, mais s'il prend un
     abonnement demi-tarif à CHF $150.-$, il ne paie que CHF $5.40.-$. À partir
     de combien de courses a-t-il intérêt à prendre un abonnement demi-tarif?
-5.  Lors du règlement d'un sinistre, l'assurance Alpha paie le 80 \% du montant
-    du dommage avec une franchise de CHF 300.-. Quant à elle, l'assurance Bêta
-    règle le 75 \% de la somme  avec une franchise de CHF 200.-.
-    Pour quels montants un assuré a-t-il avantage à choisir l'assurance Alpha?<br>
-    :Remarque: La franchise est la somme d'argent qui est à la charge de
-    l'assuré. L'assureur indemnise les dommages dépassant ce montant.
 
 ```{block} solution
 {.lower-alpha-paren .columns-2}
@@ -227,7 +221,6 @@ Résolvez les problèmes suivants à l'aide d'inéquations du 1<sup>er</sup> deg
 2. Au moins 2.5 heures.
 3. À partir de 175 kWh.
 4. À partir de 28 voyages.
-5. À partir de 2000.- CHF.
 ```
 
 ### Exercice {num2}`exercice:1-inequ-ex4`
