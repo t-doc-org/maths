@@ -208,10 +208,10 @@ coefficient est 1. Dans cet exemple, il faut isoler le $y$ de l'équation (2).
     x &= {\color{red}-\dfrac{5}{8}}$$
 
 4.  Remplacez $x$ par sa valeur dans la 2e équation:<br>
-    $y = -3 - 2{\color{red}-\dfrac{5}{8}} = -3 + \dfrac{5}{4} = -\dfrac{12}{4} + \dfrac{5}{4} =  {\color{magenta}-\dfrac{7}{4}}$
+    $y = -3 - 2 \cdot \left({\color{red}-\dfrac{5}{8}}\right) = -3 + \dfrac{5}{4} = -\dfrac{12}{4} + \dfrac{5}{4} =  {\color{magenta}-\dfrac{7}{4}}$
 
 5.  Notez la solution:<br>
-    $S=\{({\color{red}-\dfrac{5}{8}};{\color{magenta}-\dfrac{7}{4}}) \}$
+    $S=\left\{\left({\color{red}-\dfrac{5}{8}};{\color{magenta}-\dfrac{7}{4}}\right)\right\}$
 ````
 
 ````{admonition} Marche à suivre - Méthode par combinaison linéaire (addition)
@@ -231,44 +231,45 @@ Pour résoudre un système d'équations par combinaison linéaire, il faut:
 ````{container} frame noprint
 # Exemple {num2}`exemple`
 
-Résolvez le système d'équation suivant: $\begin{cases}2x = 5y - 4 \quad &(1)\\
-3x - 6y =-3 &(2)\end{cases}$
+Résolvez le système d'équation suivant:
+$$\begin{cases}2x = 5y - 4 \quad &(1)\\
+3x - 6y =-3 &(2)\end{cases}$$
 
 
 1.  Mettez la 1re équation sous la bonne forme:<br>
-    $\begin{cases}2x-5y = 4\\
+    $\begin{cases}2x-5y = -4\\
     3x - 6y = -3
     \end{cases}$
 
 2.  Pour pouvoir supprimer les $x$, multipliez la 1re équation par $3$ et la
     2e par $-2$:<br>
-    $\begin{cases}2x-5y = 4 \qquad &|& \cdot 3\\
+    $\begin{cases}2x-5y = -4 \qquad &|& \cdot 3\\
     3x - 6y = -3 &|& \cdot (-2)
     \end{cases}$
 
-    $\begin{cases}\phantom{-}6x-15y = 12\\
+    $\begin{cases}\phantom{-}6x-15y = -12\\
     -6x + 12y = 6
     \end{cases}$
 
 3.  Additionnez les deux équations:
-    $$6x & - & 15y & = & 12\\
+    $$6x & - & 15y & = & -12\\
     -6x & + & 12y & = & 6\\
     \hline
-    & &-3y & = & 18\\$$
+    & &-3y & = & -6\\$$
 
 4.  Résolvez l'équation:<br>
-    $$-3y &= 18 \qquad &|& :(-3)\\
-    y &= -\dfrac{18}{3} = {\color{magenta}-6}$$
+    $$-3y &= -6 \qquad &|& :(-3)\\
+    y &= \dfrac{6}{3} = {\color{magenta}2}$$
 
 4.  Remplacez $y$ par sa valeur dans une des équations de départ:<br>
-    $$2x-5 \cdot ({\color{magenta}-6}) &= 4 \qquad &|& \text{CL}\\
-    2x+30 &= 4 &|& - 30\\
-    2x &= 26 &|& :2\\
-    x &= {\color{red}13}\\
+    $$2x  &= 5 \cdot {\color{magenta}2} + 4 \qquad &|& \text{CL}\\
+    2x &= 10 - 4 &|& \text{CL}\\
+    2x &= 6 &|& :2\\
+    x &= \dfrac{6}{2} = {\color{red}3}\\
     $$
 
 5.  Notez la solution:<br>
-    $S=\{({\color{red}13};{\color{magenta}-6}) \}$
+    $S=\{({\color{red}3};{\color{magenta}2}) \}$
 ````
 
 ```{container} frame instructor noprint
