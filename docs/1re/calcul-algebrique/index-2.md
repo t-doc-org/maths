@@ -9,5 +9,4 @@ equations
 inequations
 systemes
 equations-quadratiques
-inequations-quadratiques
 ```
