@@ -89,10 +89,10 @@ render.vecteurs3 = el => {
   return initBoard(el, [attrs.print, {boundingBox: [-4, 3, 7, -5],
     }], board => {
     board.create('arrow', [[0, 0], [-3,2]], {
-      name: `\\(\\vec{v_1}\\)`, label: {position: '0.45fr right', offset: [0, -5]},
+      name: `\\(\\vec{u}\\)`, label: {position: '0.45fr right', offset: [0, -5]},
     });
     board.create('arrow', [[0,0], [6,-4]], {
-      name: `\\(\\vec{v_2}\\)`, label: {position: '0.45fr right', offset: [0, -5]},
+      name: `\\(\\vec{v}\\)`, label: {position: '0.45fr right', offset: [0, -5]},
     });
   });
 };
@@ -100,7 +100,7 @@ render.vecteurs4 = el => {
   return initBoard(el, [attrs.print, {boundingBox: [-2, 5, 7, -1],
     }], board => {
     board.create('arrow', [[0, 0], [1,4]], {
-      name: `\\(\\vec{v_1}\\)`, label: {position: '0.5fr right'},
+      name: `\\(\\vec{u}\\)`, label: {position: '0.5fr right'},
     });
     board.create('arrow', [[0,0], [5,2]], {
       name: `\\(\\vec{v_2}\\)`, label: {position: '0.5fr right'},
