@@ -1015,7 +1015,7 @@ $h = 2.64$
 ### Exercice {num2}`exercice:2-trigo-thm-ex11`
 
 ````{list-grid} 3fr 5fr
-- Déterminez les longueurs $x$ et $y$ dans la figure ci-contre.
+- $ABC$ est un triangle quelconque. Déterminez les longueurs $x$ et $y$ dans la figure ci-contre.
 
 - ```{jsxgraph} triangles4Exo
   :style: width: 80%; border: none;
