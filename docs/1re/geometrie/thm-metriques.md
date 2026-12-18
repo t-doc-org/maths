@@ -248,9 +248,8 @@ $c = \sqrt{7^2 - 5^2} = \sqrt{49 - 25} = \sqrt{24} = 2\sqrt{6} \simeq 4.9\text{ 
 ````
 `````
 
-```{container} noprint frame
-# Démonstation
-
+```{admonition} Démonstration
+:class: attention, dropdown
 Le théorème de la hauteur peut être démontré à l'aide du théorème de Pythagore.
 
 Pythagore dans le triangle $HBC$: $a^2 = h_c^2 + c^2 (1)$<br>
@@ -301,8 +300,8 @@ $HB = \dfrac{6^2}{2} = \dfrac{36}{2} = 18 \text{ cm}$
 ````
 `````
 
-````{container} noprint frame
-# Démonstation
+````{admonition} Démonstration
+:class: attention, dropdown
 
 Le théorème d'Euclie peut être démontré à l'aide du théorème de Pythagore et du
 théorème de la hauteur.
