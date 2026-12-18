@@ -26,7 +26,6 @@ notes = [3, 4.5, 4, 3.5, 5, 6, 6, 4, 4.5, 5, 5, 4, 4.5, 5.5, 5, 6, 5.5, 4.5,
 :editor: ab5101ec-eb25-427a-b4d5-faf5aab20370
 :name: moyenne
 :after: notes
-:reset: hide
 # Écrivez une fonction qui permet de calculez la moyenne des valeurs d'une liste passée en paramètre
 ```
 
@@ -58,7 +57,6 @@ sinon il faut faire la moyenne des deux éléments centraux.
 :editor: d34b350f-6de6-4795-a392-cca7d8e670d4
 :name: mediane
 :after: moyenne
-:reset: hide
 # Écrivez une fonction qui permet de calculez la médiane des valeurs d'une liste passée en paramètre
 ```
 
@@ -94,7 +92,6 @@ le nombre total d'éléments.
 :editor: 88cdf485-e6cd-4f2c-b55b-1d77fcf32c00
 :name: variance
 :after: mediane
-:reset: hide
 # Écrivez une fonction qui permet de calculez la variance des valeurs d'une liste passée en paramètre
 ```
 
@@ -122,7 +119,6 @@ Pour calculer l'écart type, il faut prendre la racine carrée de la variance.
 :editor: 6480c235-7517-4a9f-83fe-7b25faeaba0c
 :name: ecart-type
 :after: variance
-:reset: hide
 # Écrivez une fonction qui permet de calculez l'écart type des valeurs d'une liste passée en paramètre
 ```
 
