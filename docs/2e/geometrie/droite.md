@@ -545,7 +545,7 @@ Soient deux droites $d_1 : \begin{pmatrix} x\\ y\\ \end{pmatrix} = \begin{pmatri
 
 ## Exercices
 
-### Exercice {nump}`exercice:2-droites-ex1`
+### Exercice {num2}`exercice:2-droites-ex1`
 
 Soit la droite
 $\begin{pmatrix} x\\ y\\ \end{pmatrix} = \begin{pmatrix} -3\\ 2\\ \end{pmatrix} +
@@ -559,7 +559,7 @@ $2$ et $3$, puis tracez cette droite dans un repère orthonormé.
 Sans corrigé.
 ```
 
-### Exercice {nump}`exercice:2-droites-ex2`
+### Exercice {num2}`exercice:2-droites-ex2`
 
 Soit la droite
 $d: \begin{pmatrix} x\\ y\\ \end{pmatrix} = \begin{pmatrix} 2\\ -5\\
@@ -573,7 +573,7 @@ $d$?
 $A \in d$; $\quad B \not\in d$; $\quad C\in d$.
 ```
 
-### Exercice {nump}`exercice:2-droites-ex3`
+### Exercice {num2}`exercice:2-droites-ex3`
 
 Déterminez les équations vectorielles des axes $Ox$ et $Oy$.
 
@@ -585,7 +585,7 @@ $\quad Oy: \begin{pmatrix} x\\ y\\ \end{pmatrix} = \lambda \cdot \begin{pmatrix}
 0\\ 1\\ \end{pmatrix}$.
 ```
 
-### Exercice {nump}`exercice:2-droites-ex4`
+### Exercice {num2}`exercice:2-droites-ex4`
 
 Déterminez l'équation vectorielle de la droite passant par
 
@@ -618,7 +618,7 @@ avec $\lambda \in \mathbb{R}$.
     3\\ \end{pmatrix}$
 ```
 
-### Exercice {nump}`exercice:2-droites-ex5`
+### Exercice {num2}`exercice:2-droites-ex5`
 
 Une droite $d$ passe par le point $A(3;-2)$ et est parallèle à la droite passant
 par $C(1;4)$ et $D(5;6)$.
@@ -635,7 +635,7 @@ par $C(1;4)$ et $D(5;6)$.
 2.  $B \not\in d$.
 ```
 
-### Exercice {nump}`exercice:2-droites-ex6`
+### Exercice {num2}`exercice:2-droites-ex6`
 
 Une droite $d$ coupe les axes en $A(0;2)$ et $B(4;0)$. Déterminez l'équation
 vectorielle de $d$.
@@ -645,7 +645,7 @@ $\begin{pmatrix} x\\ y\\ \end{pmatrix} = \begin{pmatrix} 4\\ 0\\ \end{pmatrix} +
 \lambda \cdot \begin{pmatrix} 4\\ -2\\ \end{pmatrix}$
 ```
 
-### Exercice {nump}`exercice:2-droites-ex7`
+### Exercice {num2}`exercice:2-droites-ex7`
 
 Calculez une équation cartésienne des droites données ci-dessous.
 
@@ -666,7 +666,7 @@ Les solutions ne sont pas uniques. Voici des solutions possibles.
 3.  $y=\dfrac{5}{6}x+\dfrac{19}{3}$
 ```
 
-### Exercice {nump}`exercice:2-droites-ex8`
+### Exercice {num2}`exercice:2-droites-ex8`
 
 Calculez une équation vectorielle des droites données ci-dessous.
 
@@ -687,7 +687,7 @@ Les solutions ne sont pas uniques. Voici des solutions possibles.
 \end{pmatrix} + \lambda \cdot \begin{pmatrix} 1\\ 2\\ \end{pmatrix}$
 ```
 
-### Exercice {nump}`exercice:2-droites-ex9`
+### Exercice {num2}`exercice:2-droites-ex9`
 
 Montrez que les six équations ci-dessous représentent la même droite.
 
@@ -706,7 +706,7 @@ Toutes les équations peuvent être transformées pour obtenir
 $y = -\dfrac{3}{2}x + \dfrac{11}{2}$.
 ```
 
-### Exercice {nump}`exercice:2-droites-ex10`
+### Exercice {num2}`exercice:2-droites-ex10`
 
 Déterminez si les deux équations vectorielles représentent la même droite.
 
@@ -737,7 +737,7 @@ Déterminez si les deux équations vectorielles représentent la même droite.
 4.  Mêmes droites.
 ```
 
-### Exercice {nump}`exercice:2-droites-ex11`
+### Exercice {num2}`exercice:2-droites-ex11`
 
 Déterminez si les droites suivantes sont confondues, strictement parallèles ou
 sécantes. Dans ce cas, déterminez leur point d'intersection $I$.
@@ -766,7 +766,7 @@ sécantes. Dans ce cas, déterminez leur point d'intersection $I$.
 6.  Sécantes; $I(20;17)$
 ```
 
-### Exercice {nump}`exercice:2-droites-ex12`
+### Exercice {num2}`exercice:2-droites-ex12`
 
 Soient les points $A(3;1)$ et $B(4;-1)$.
 
@@ -783,7 +783,7 @@ Soient les points $A(3;1)$ et $B(4;-1)$.
 2.  $P(\frac{7}{2};0)$; $\quad Q(0;7)$.
 ```
 
-### Exercice {nump}`exercice:2-droites-ex13`
+### Exercice {num2}`exercice:2-droites-ex13`
 
 Soit la droite $d: \begin{pmatrix} x\\ y\\ \end{pmatrix} = \begin{pmatrix} 3\\
 -1\\ \end{pmatrix} + \lambda \cdot \begin{pmatrix} 2\\ 5\\ \end{pmatrix}$,

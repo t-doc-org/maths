@@ -542,7 +542,7 @@ render.demoProj = el => {
 
 ## Exercices
 
-### Exercice {nump}`exercice:2-scalaire-ex1`
+### Exercice {num2}`exercice:2-scalaire-ex1`
 
 Calculez le produit scalaire $\vec{v} \cdot \vec{w}$ et l'angle $\varphi$ des
 vecteurs $\vec{v}$ et $\vec{w}$ avec
@@ -563,7 +563,7 @@ vecteurs $\vec{v}$ et $\vec{w}$ avec
 5. $\vec{v}\cdot\vec{w}=-1$ et $\varphi= 98.13^\circ$
 ```
 
-### Exercice {nump}`exercice:2-scalaire-ex2`
+### Exercice {num2}`exercice:2-scalaire-ex2`
 
 Déterminez les angles du triangle $ABC$: $A(2;-2)$, $B(4;2)$, $C(-2;5)$.
 
@@ -571,7 +571,7 @@ Déterminez les angles du triangle $ABC$: $A(2;-2)$, $B(4;2)$, $C(-2;5)$.
 $\alpha = 56.31^\circ$, $\beta = 90^\circ$ et $\gamma = 33.69^\circ$
 ```
 
-### Exercice {nump}`exercice:2-scalaire-ex3`
+### Exercice {num2}`exercice:2-scalaire-ex3`
 
 Quels sont les angles engendrés par le vecteur
 $\vec{v} =\begin{pmatrix}4\\-2\end{pmatrix}$ et les axes $Ox$ et $Oy$?
@@ -581,7 +581,7 @@ $\varphi_x = 26.57^\circ$, $\varphi_y = 63.43^\circ$.
 ```
 
 
-### Exercice {nump}`exercice:2-scalaire-ex4`
+### Exercice {num2}`exercice:2-scalaire-ex4`
 
 Calculez la valeur de $m$ pour que $\vec{u}$ et $\vec{v}$ soient orthogonaux.
 
@@ -595,7 +595,7 @@ Calculez la valeur de $m$ pour que $\vec{u}$ et $\vec{v}$ soient orthogonaux.
 2. $m_{1,2} = \dfrac{1 \pm \sqrt{145}}{12}$
 ```
 
-### Exercice {nump}`exercice:2-scalaire-ex5`
+### Exercice {num2}`exercice:2-scalaire-ex5`
 
 Soient les points $A(2;3)$, $B(7;0)$, $C(11.5;7.5)$ et $D(6.5;10.5)$.
 Montrez que le polygone $ABCD$ est un rectangle.
@@ -606,7 +606,7 @@ $\overrightarrow{AD} = \overrightarrow{BC}$ et que l'un des angles vaut
 $90^\circ$.
 ```
 
-### Exercice {nump}`exercice:2-scalaire-ex6`
+### Exercice {num2}`exercice:2-scalaire-ex6`
 
 Déterminez les composantes des vecteurs $\vec{v}$ de norme $\dfrac{13}{2}$ et
 orthogonal à $\vec{u} = \begin{pmatrix}5\\-12\end{pmatrix}$.
@@ -615,7 +615,7 @@ orthogonal à $\vec{u} = \begin{pmatrix}5\\-12\end{pmatrix}$.
 $\vec{v}= \pm\begin{pmatrix}6\\ \frac{5}{2}\end{pmatrix}$
 ```
 
-### Exercice {nump}`exercice:2-scalaire-ex7`
+### Exercice {num2}`exercice:2-scalaire-ex7`
 
 Soient les points $A$, $B$ et $P$, calculez la projection orthogonale $P'$ du
 point $P$ sur la droite $d$ passant par $A$ et $B$, puis déterminez le point
@@ -633,7 +633,7 @@ $P''$ symétrique du point $P$ par rapport à la droite $d$.
 3. $P'(\frac{1}{2};\frac{15}{2})$, $P''(5;12)$
 ```
 
-### Exercice {nump}`exercice:2-scalaire-ex8`
+### Exercice {num2}`exercice:2-scalaire-ex8`
 
 Déterminez l'aire du triangle $ABC$.
 
@@ -647,7 +647,7 @@ Déterminez l'aire du triangle $ABC$.
 2.  $18$
 ```
 
-### Exercice {nump}`exercice:2-scalaire-ex9`
+### Exercice {num2}`exercice:2-scalaire-ex9`
 
 Dans le plan, soient l'équation d'une droite $d$ et un point$P$ donnés.
 Calculez une équation cartésienne de la droite $d'$ perpendiculaire à $d$ et
