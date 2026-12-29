@@ -3,9 +3,20 @@
 % Copyright 2025 David Rueda
 % SPDX-License-Identifier: CC-BY-NC-SA-4.0
 
+```{metadata}
+page-break-force: 2
+page-break-avoid-inside: 3
+```
+
 # Cercle
 
-## Équation du cercle
+```{container} frame noprint instructor
+{xopp}`Corrigés détaillés <corriges/cercle.xopp>`
+```
+
+## Théorie
+
+### Équation du cercle
 
 ````{admonition} Définition
 :class: note
@@ -36,7 +47,8 @@ L'équation développée est de la forme:
 :style: width: 40%; border: none;
 ```
 
-### Exemple {num2}`exemple`
+```{container} frame noprint
+# Exemple {num2}`exemple`
 
 Le cercle centré en $C(1; 2)$ et de rayon $4$ a pour équation cartésienne
 canonique
@@ -50,8 +62,26 @@ $$
 x^2 - 2x + 1 + y^2 - 4y + 4 &= 16\\
 x^2 + y^2 - 2x - 4y - 11 &= 0
 $$
+```
 
-### Exemple {num2}`exemple`
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:2-eq-cercle-ex1>`.
+```
+
+```{admonition} Rappel - Complétition du carré
+:class: tip
+La complétion du carré est une méthode qui permet d'écrire un polynôme
+$ax^2 + bx + c$ sous forme canonique $a(x - x_s) + y_s$. Elle est notamment
+utilisée pour trouver le sommet $(x_s; y_s)$ d'une parabole.
+
+Il faut touver pour quelles valeurs $x^2 - 6x + ... = (x + ...)^2$ sachant que
+$-6x$ est le double produit.
+
+$x^2 - 6x + 8 = x^2 - 6x {\color{green} + 9} {\color{red} - 9} + 8 = (x^2 - 6x + 9) - 9 + 8 = (x - 3)^2 - 1$
+```
+
+```{container} frame noprint
+# Exemple {num2}`exemple`
 
 Déterminez le centre et le rayon du cercle dont l'équation cartésienne est
 $x^2 + y^2 + 6x - 2y + 14 = 0$.
@@ -69,8 +99,15 @@ x^2 + 6x + 9 {\color{red} - 9}  + y^2 - 2y + 1 {\color{red} - 1} + 6 &= 0\\
 $$
 
 Le centre est $C({\color{blue}-3}; {\color{green}1})$ et le rayon est de ${\color{violet}2}$.
+```
 
-## Position relative d'une droite et d'un cercle
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:2-eq-cercle-ex2>` et
+{numref}`exercice %s<exercice:2-eq-cercle-ex3>`.
+```
+
+
+### Position relative d'une droite et d'un cercle
 
 ```{admonition} Propriétés
 - Si $\delta(C,d) < r$, la droite $d$ coupe le cercle $\Gamma$ et il y a deux
@@ -96,7 +133,8 @@ Le centre est $C({\color{blue}-3}; {\color{green}1})$ et le rayon est de ${\colo
   ```
 ````
 
-### Exemple {num2}`exemple`
+```{container} frame noprint
+# Exemple {num2}`exemple`
 
 Soient le cercle d'équation $\Gamma: (x + 2)^2 + (y - 1) = 16$ et la droite
 d'équation $d: x + y -3 = 0$, calculez la distance de la droite $d$ au centre
@@ -112,9 +150,15 @@ $$
 $$
 
 $\delta(C, d) < 4$, le droite coupe le cercle en deux points.
+```
 
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:2-eq-cercle-ex4>` et
+{numref}`exercice %s<exercice:2-eq-cercle-ex5>`.
+```
 
-### Exemple {num2}`exemple`
+```{container} frame noprint
+# Exemple {num2}`exemple`
 
 Calculez les points d'intersection du cercle d'équation
 $\Gamma: (x + 2)^2 + (y - 1) = 16$ et de la droite d'équation
@@ -148,9 +192,14 @@ $$
 
 $y_1 = -2 + 3 = 1 \implies I_1(2; 1)$<br>
 $y_2 = -(-2) + 3 = 5 \implies I_2(-2; 5)$<br>
+```
 
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:2-eq-cercle-ex6>` et
+{numref}`exercice %s<exercice:2-eq-cercle-ex7>`.
+```
 
-## Tangente à un cercle
+### Tangente à un cercle
 
 ````{admonition} Définition
 :class: note
@@ -167,10 +216,14 @@ rayon $r > 0$ au point $T(x_1; y_1)$ est donnée par
 :style: width: 80%; border: none;
 ```
 
-### Exemple {num2}`exemple`
+```{container} frame noprint
+# Exemple {num2}`exemple`
 
 Soit le cercle $\Gamma: (x + 2)^2 + (y - 4)^2 = 25$, calculez la droite
 tangente à ce cercle au point $T({\color{purple}2}; {\color{green}1})$.
+
+Vérifiez que $T \in \Gamma$:<br>
+$({\color{purple}2} + 2)^2 + ({\color{green}1} - 4)^2 = 4^2 + (-3)^2 = 16 + 9 = 25$ Correct.
 
 Le centre du cercle est $C(-2; 4)$.
 
@@ -184,6 +237,12 @@ $$
 $$
 
 L'équation de la tangente au cercle au point $T(2; 1)$ est $4x - 3y - 5 = 0$.
+```
+
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:2-eq-cercle-ex8>` et
+{numref}`exercice %s<exercice:2-eq-cercle-ex9>`.
+```
 
 <script type="module">
 const {attrs, initBoard, JXG, render} = await tdoc.import('jsxgraph.js');
@@ -306,3 +365,180 @@ render.defTangente = el => {
   });
 };
 </script>
+
+## Exercices
+
+### Exercice {num2}`exercice:2-eq-cercle-ex1`
+
+Déterminez l'équation cartésienne canonique, puis développée des cercles de
+centre $C$ et de rayon $r$ donnés.
+
+{.columns-2  .lower-alpha-paren}
+1. $C(1;-3)$ et $r = 4$
+2. $C(-2;4)$ et $r = \sqrt{7}$
+3. $C(0;0)$ et $r = 3$
+4. $C(-1;2)$ et $r = 3\sqrt{5}$
+
+```{block} solution
+{.lower-alpha-paren}
+1.  $(x-1)^2 + (y+3)^2 = 16 \iff x^2 - 2x + y^2 + 6y - 6 = 0$
+2.  $(x+2)^2 + (y-4)^2 = 7 \iff x^2 + 4x + y^2 - 8y + 13 = 0$
+3.  $x^2 + y^2 = 9 \iff x^2 + y^2 - 9 = 0$
+4.  $(x+1)^2 + (y-2)^2 = 45 \iff x^2 + 2x + y^2 - 4y - 40 = 0$
+```
+
+### Exercice {num2}`exercice:2-eq-cercle-ex2`
+
+Les équations suivantes représentent-elles des cercles? Si oui, déterminez leur
+centre $C$ et leur rayon $r$.
+
+{.columns-2  .lower-alpha-paren}
+1. $x^2 + y^2 - 2x + 4y = 20$
+2. $x^2 + y^2 - 2x + 4y + 14 = 0$
+3. $x^2 + y^2 + 4x - 2y + 5 = 0$
+4. $x^2 + y^2 + 3xy + 2y - 10 = 0$
+5. $x^2 + y^2 + x = 0$
+6. $x^2 + y^2 + 2x - 6y - 6 = 0$
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1.  $C(1;-2)$ et $r=5$
+2.  Figure vide
+3.  $C(-2;1)$ et $r=0$ (c'est un point)
+4.  Pas un cercle
+5.  $C(-\frac{1}{2};0)$ et $r=\dfrac{1}{2}$
+6.  $C(-1;3)$ et $r=4$
+```
+
+### Exercice {num2}`exercice:2-eq-cercle-ex3`
+
+Donnez l'équation cartésienne du cercle
+
+{.lower-alpha-paren}
+1.  de centre $C(2;-3)$ et de rayon $7$;
+2.  de centre $C(6;-8)$ et passant par l'origine;
+3.  de diamètre $AB$, avec $A(3;2)$ et $B(-1;6)$;
+4.  de centre $C(1;-1)$ et tangent à la droite d'équation $5x + 9 = 12y$;
+5.  passant par $A(3;1)$ et $B(-1;3)$ et dont le centre est sur la droite
+    d'équation $3x = y + 2$;
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1. $(x-2)^2 + (y+3)^2 = 49$
+2. $(x-6)^2 + (y+8)^2 = 100$
+3. $(x-1)^2 + (y-4)^2 = 8$
+4. $(x-1)^2 + (y+1)^2 = 4$
+5. $(x-2)^2 + (y-4)^2 = 10$
+```
+
+### Exercice {num2}`exercice:2-eq-cercle-ex4`
+
+Soient le point $A(3;9)$ et le cercle
+$\Gamma$ d'équation $x^2 + y^2 - 26x + 30y + 313 = 0$. Quelle est la position de
+$A$ par rapport à $\Gamma$? Déterminez la plus courte distance de $A$ à $\Gamma$.
+
+```{block} solution
+Le point est à l'extérieur du cercle et $d = 17$
+```
+
+### Exercice {num2}`exercice:2-eq-cercle-ex5`
+
+Déterminez si la droite et le cercle d'équations données se coupent, sont
+tangents ou ne se touchent pas.
+
+{.lower-alpha-paren}
+1. $y = 2x - 3$;  $\quad x^2 + y^2 - 3x + 2y = 3$
+2. $x - 2y - 1 = 0$; $\quad x^2 + y^2 - 8x + 2y + 12 = 0$
+3. $y = x + 10$; $\quad x^2 + y^2 = 1$
+
+```{block} solution
+{.lower-alpha-paren .columns-3}
+1.  Ils se coupent
+2.  Ils sont tangents
+3.  Ils ne se touchent pas
+```
+
+### Exercice {num2}`exercice:2-eq-cercle-ex6`
+
+Calculez les points d'intersection du cercle et de la droite d'équations données.
+
+{.lower-alpha-paren}
+1. $x^2 + y^2 = 25$; $\quad 2x - y - 5 = 0$
+2. $x^2 + y^2 - 4x - 6y - 12 = 0$; $\quad 3x - 4y - 19 = 0$
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1.  $(0;-5)$ et $(4;3)$
+2.  $(5;-1)$
+```
+
+### Exercice {num2}`exercice:2-eq-cercle-ex7`
+
+Calculez les points d'intersection du cercle d'équation
+$x^2 + y^2 + 15x - 12y + 36 = 0$ avec les axes de coordonnées.
+
+```{block} solution
+$(-12;0)$; $(-3;0)$; $(0;6)$
+```
+
+### Exercice {num2}`exercice:2-eq-cercle-ex8`
+
+Vérifiez que le point $T$ est sur le cercle d'équation $\Gamma$, puis déterminez
+l'équation de la tangente $d$ à $\Gamma$ passant par $T$.
+
+{.lower-alpha-paren}
+1. $T(2;-2)$;  $\quad \Gamma: (x-1)^2 + (y+3)^2 = 2$
+2. $T(1;-2)$; $\quad \Gamma: x^2 + y^2 = 5$
+3. $T(-3;1)$; $\quad \Gamma: x^2 + y^2 - 2x + 4y = 20$
+4. $T(-3;0)$; $\quad \Gamma: x^2 + y^2 + 4x - 4y + 3 = 0$
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1.  $d: x + y = 0$
+2.  $d: x - 2y - 5 = 0$
+3.  $d: 4x - 3y + 15 = 0$
+4.  $d: x + 2y + 3 = 0$
+```
+
+### Exercice {num2}`exercice:2-eq-cercle-ex9`
+
+Montrez que les cercles d'équation $x^2 + y^2 = 49$ et
+$x^2 + y^2 - 6x - 8y + 21 = 0$ sont tangents en un point $T$ à déterminer.
+
+```{block} solution
+$T\left(\dfrac{21}{5};\dfrac{28}{5}\right)$
+```
+
+### Challenge {nump}`challenge`
+
+Donnez l'équation cartésienne du cercle
+
+{.lower-alpha-paren}
+1.  tangent à la droite d'équation $x + y = 4$ en $T(1;3)$ et dont le centre est
+    sur l'axe $Ox$;
+2.  passant par $A(-1;5)$, $B(-2;-2)$ et $C(5;5)$.
+
+```{solution}
+{.lower-alpha-paren .columns-2}
+1. $(x+2)^2 + y^2 = 18$
+2. $(x-2)^2 + (y-1)^2 = 25$
+```
+
+### Challenge {nump}`challenge`
+
+Déterminez les équations des cercles qui ont leur centre sur la droite
+$4x - 5y = 3$ et qui sont tangents aux deux droites d'équations
+
+$$t_1: 2x = 3y + 10 \quad \text{ et } \quad t_2: 2y = 3x + 5$$
+
+```{solution}
+$(x-2)^2 + (y-1)^2 = \dfrac{81}{13} \quad$ et
+$(x+8)^2 + (y+7)^2 = \dfrac{25}{13}$
+```
+
+
+## Solutions
+
+```{blocks} solution
+:class: allow-break-inside
+```
