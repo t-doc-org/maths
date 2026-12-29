@@ -3,9 +3,21 @@
 % Copyright 2025 David Rueda
 % SPDX-License-Identifier: CC-BY-NC-SA-4.0
 
+```{metadata}
+page-break-force: 2
+page-break-avoid-inside: 3
+```
+
 # Questions métriques dans le plan
 
-## Distance d'un point à une droite
+```{container} frame noprint instructor
+{xopp}`Corrigés détaillés <corriges/metrique-plan.xopp>`
+```
+
+## Théorie
+
+### Distance d'un point à une droite
+
 
 ````{admonition} Définition
 :class: note
@@ -25,7 +37,76 @@ normal** (orthogonal) à $d$.
 :style: width: 80%; border: none;
 ```
 
-## Exemple {num2}`exemple`
+<script type="module">
+const {attrs, initBoard, JXG, render} = await tdoc.import('jsxgraph.js');
+render.proj = el => {
+  return initBoard(el, [attrs.print, {
+    boundingbox: [-3, 4.5, 9, -1],
+    axis: false, grid: false,
+    defaults: {
+      segment: {dash: 2, strokeWidth: 1},
+    },
+  }], board => {
+    const P = board.create('point', [6,1], {
+      withLabel: true,
+      name: `\\(P\\)`, label: {offset: [-10, -20]},
+    });
+    const B = board.create('point', [0, 0]);
+    const A = board.create('point', [1, 3], {
+      withLabel: true,
+      name: `\\(A\\)`, label: {offset: [0, 10]},
+    });
+    const AP = board.create('arrow', [A, P], {
+      name: `\\(\\overrightarrow{AP}\\)`,
+      label: {position: '0.4fr left', distance: 0.5},
+    });
+    const PB = board.create('line', [P, B]);
+    const Pd = board.create('orthogonalprojection', [A, PB], {
+      name: `\\(P'\\)`, label: {offset: [-10, -20]},
+    });
+    board.create('line', [A, Pd], {dash: 3});
+    const APd = board.create('line', [A, Pd], {
+      name: '\\(d\\)', withLabel: true, label: {offset: [-20, -5]},
+      dash: 3,
+    });
+    board.create('arrow', [P, B], {
+      name: `\\(\\vec{n}\\)`,
+      label: {position: '0.6fr left', distance: 2},
+    });
+  });
+};
+</script>
+
+`````{admonition} Démonstration
+:class: attention, dropdown
+````{list-grid} 1fr 1fr
+- $$
+  \delta(P; d) &= \| \overrightarrow{PP'} \| \\
+  &= \bigl\| \frac{\overrightarrow{PA} \cdot \vec{n}}{\| \vec{n} \|^2} \cdot \vec{n} \bigr\| \\
+  &= \bigl\| \frac{\overrightarrow{PA} \cdot \vec{n}}{\| \vec{n} \|} \cdot \dfrac{\vec{n}}{\| \vec{n} \|} \bigr\| \\
+  &= \frac{| \overrightarrow{PA} \cdot \vec{n} |}{\| \vec{n} \|} \\
+  &= \frac{| \overrightarrow{AP} \cdot \vec{n} |}{\| \vec{n} \|} \\
+  $$
+- ```{jsxgraph} proj
+  :style: width: 80%; border: none;
+  ```
+  $\dfrac{\vec{n}}{\| \vec{n} \|}$ est un vecteur unitaire, sa norme vaut $1$.
+  $|\overrightarrow{PA} \cdot \vec{n}| = |\overrightarrow{AP} \cdot \vec{n}|$,
+  car la valeur absolue ne tient pas compte du signe.
+````
+Soit $A(x_A; y_A)$.
+
+$A \in d \implies d: ax_A + by_A + c = 0 \implies c = -(ax_A + by_A)$
+
+$$\overrightarrow{AP} \cdot \vec{n} &= \begin{pmatrix}  x_0 - x_A\\ y_0 - y_A \end{pmatrix} \cdot \begin{pmatrix}  a\\ b \end{pmatrix} \\
+&= (x_0-x_A) \cdot a + (y_0 - y_A) \cdot b \\
+&= ax_0 - ax_A + by_0 - by_A \\
+&= ax_0 + by_0 - (ax_A + by_A) \\
+&= ax_0 + by_0 - c$$
+`````
+
+```{container} frame noprint
+# Exemple {num2}`exemple`
 
 Soit la droite $d$ d'équation $d: 3x + 4y - 5 = 0$, calculez la distance de la
 droite au point $P(-2; 1)$.
@@ -37,8 +118,10 @@ $$
 &= \dfrac{\bigl| -7 \bigr|}{\sqrt{25}} \\
 &= \dfrac{7}{5} = 1.4
 $$
+```
 
-## Exemple {num2}`exemple`
+```{container} frame noprint
+# Exemple {num2}`exemple`
 
 Soit la droite d sous forme paramétrique
 $d: \left\{
@@ -62,8 +145,18 @@ $$\delta(P;d) &= \dfrac{\bigl| \overrightarrow{AP} \cdot \vec{n} \bigr|}{\| \vec
 &= \dfrac{\bigl| -1 \cdot (-2) + (-1) \cdot (-1)|}{\sqrt{4 + 1}} \\
 &= \dfrac{3}{\sqrt{5}} = \dfrac{3\sqrt{5}}{5} \simeq 1.34 \\
 $$
+```
 
-## Bissectrices de deux droites
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:2-metr-plan-ex1>`,
+{numref}`exercice %s<exercice:2-metr-plan-ex2>`,
+{numref}`exercice %s<exercice:2-metr-plan-ex3>`,
+{numref}`exercice %s<exercice:2-metr-plan-ex4>`,
+{numref}`exercice %s<exercice:2-metr-plan-ex5>` et
+{numref}`exercice %s<exercice:2-metr-plan-ex6>`.
+```
+
+### Bissectrices de deux droites
 
 ````{admonition} Définition
 :class: note
@@ -81,7 +174,8 @@ Les équations des bissectrices de $d_1$ et $d_2$ sont données par
 :style: width: 50%; border: none;
 ```
 
-## Exemple {num2}`exemple`
+```{container} frame noprint
+# Exemple {num2}`exemple`
 
 Soient deux droites $d_1: 4x + 3y + 2 = 0$ et
 $d_2: y = -\dfrac{3}{4}x + \dfrac{1}{8}$,
@@ -115,6 +209,13 @@ $$
 8x + 6y + 4 &= -6x - 8y + 1\\
 b_2: \quad\quad 14x + 14y + 3 &= 0
 $$
+```
+
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:2-metr-plan-ex7>`,
+{numref}`exercice %s<exercice:2-metr-plan-ex8>` et
+{numref}`exercice %s<exercice:2-metr-plan-ex9>`.
+```
 
 <script type="module">
 const {attrs, initBoard, JXG, render} = await tdoc.import('jsxgraph.js');
@@ -212,3 +313,141 @@ render.bissectrices = el => {
   });
 };
 </script>
+
+## Exercices
+
+### Exercice {num2}`exercice:2-metr-plan-ex1`
+
+Dans le plan sont donnés l'équation d'une droite $d$ et un point $P$.
+Calculez la distance du point $P$ à la droite $d$.
+
+{.columns-2  .lower-alpha-paren}
+1. $d: y = -2x + 4$; $P(-7;-5)$
+2. $d: 3x + 2y - 1 = 0$; $P(4;2)$
+3. $d: \begin{pmatrix}x\\y\end{pmatrix} = \begin{pmatrix}2\\6\end{pmatrix} + \lambda \cdot \begin{pmatrix}2\\1\end{pmatrix}$; $P(6;-1)$
+4. $d: y = -x + 4$; $P(5;2)$
+5. $d: x = 2$; $P(-1;1)$
+6. $d: y = x - 4$; $P(6;-4)$
+
+```{block} solution
+{.columns-3  .lower-alpha-paren}
+1.  $\dfrac{23\sqrt{5}}{5} \approx 10.29$
+2.  $\dfrac{15\sqrt{13}}{13} \approx 4.16$
+3.  $\dfrac{18\sqrt{5}}{5} \approx 8.05$
+4.  $\dfrac{3\sqrt{2}}{2} \approx 2.12$
+5.  $3$
+6.  $3\sqrt{2} \approx 4.24$
+```
+
+### Exercice {num2}`exercice:2-metr-plan-ex2`
+
+Calculez l'aire d'un carré dont l'un des sommets est $A(2;-5)$ et dont l'un des
+côtés a pour support la droite $d: x = 2y + 7$.
+
+```{block} solution
+$5$
+```
+
+### Exercice {num2}`exercice:2-metr-plan-ex3`
+
+Calculez l'aire d'un rectangle connaissant le sommet $A(-2;1)$ et les équations
+des droites formant deux côtés non parallèles: $3x = 2y + 5$ et
+$4x + ay + 14 = 0$.
+
+```{block} solution
+$6$
+```
+
+### Exercice {num2}`exercice:2-metr-plan-ex4`
+
+Calculez la distance qui sépare les droites d'équation $4x - 3y = 8$ et
+$8x = 6y$, après avoir vérifié leur parallélisme.
+Déterminez l'équation de la droite $d$ située à équidistance de ces deux droites.
+
+```{block} solution
+$\dfrac{8}{5}$; $ \quad d: 4x - 3y = 4$
+```
+
+### Exercice {num2}`exercice:2-metr-plan-ex5`
+
+Déterminez les équations des droites situées à distance $1$ de la droite
+$4x - 3y = 8$.
+
+```{block} solution
+$4x - 3y - 13 = 0$; $ \quad 4x - 3y - 3 = 0$
+```
+
+### Exercice {num2}`exercice:2-metr-plan-ex6`
+
+Calculez la distance au point $P$ de la droite $d$ passant par $A$ et $B$, puis
+calculez les coordonnées de la projection orthogonale $P'$ de $P$ sur la droite
+$d$ et enfin celles de l'image $P''$ de $P$ par la symétrie d'axe $d$ pour
+
+{.columns-2  .lower-alpha-paren}
+1. $A(1; 2)$, $B(4; 6)$ et $P (2; 1)$;
+2. $A(-1; 6)$, $B(4; -6)$ et $P (3; 2)$.
+
+```{block} solution
+{.lower-alpha-paren}
+1. $\delta(P,d) = \dfrac{7}{5}$; $ \qquad P'\Bigl(\dfrac{22}{25};\dfrac{46}{25}\Bigr)$; $ \qquad P''\Bigl({-\dfrac{6}{25}};\dfrac{67}{25}\Bigr)$
+2. $\delta(P,d) = \dfrac{28}{13}$; $ \qquad P'\Bigl(\dfrac{171}{169};\dfrac{198}{169}\Bigr)$; $ \qquad P''\Bigl({-\dfrac{165}{169}};\dfrac{58}{169}\Bigr)$
+```
+
+### Exercice {num2}`exercice:2-metr-plan-ex7`
+
+Calculez les équations des bissectrices des droites d'équations ci-dessous.
+
+{.lower-alpha-paren}
+1. $x + 2y = 7$ et $4x - 2y - 9 = 0$
+2. $2x = 3y + 5$ et $4y = 6x + 7$
+3. Axe $Oy$ et $y = \dfrac{4}{3}x$
+4. $x = 3y - 5$ et $\left\{ \begin{aligned}
+     x &= -4 -  \lambda \\
+     y &=  3 - 3\lambda
+  \end{aligned}\right.$
+
+```{block} solution
+{.lower-alpha-paren}
+1.  $b_1: 2x - 6y + 5 = 0$; $ \qquad b_2: 6x + 2y - 23 = 0$
+2.  $b_1: 2x + 2y + 17 = 0$; $ \qquad b_2: 10x - 10y - 3 = 0$
+3.  $b_1: y = 3x$; $ \qquad b_2: y = -\dfrac{x}{3}$
+4.  $b_1: y = -x - 5$; $ \qquad b_2: y = x + 5$
+```
+
+### Exercice {num2}`exercice:2-metr-plan-ex8`
+
+Soient les droites $d_1: y = x$ et $d_2: 3x + 4y - 12 = 0$, déterminez un point
+de $d_1$ situé à la même distance de $d_2$ et de l'axe $Ox$.
+
+```{block} solution
+$(1;1)$ ou $(6;6)$
+```
+
+### Exercice {num2}`exercice:2-metr-plan-ex9`
+
+Déterminez les équations des bissectrices intérieures du triangle $ABC$, avec
+$A(-5;-5)$, $B(-5;10)$ et $C(15;-5)$.
+
+```{block} solution
+$x - y = 0$; $ \qquad 2x + y = 0$; $ \qquad x + 3y = 0$
+```
+
+### Challenge
+
+Calculez les coordonnées du centre et le rayon du cercle inscrit dans le
+triangle dont les côtés sont formés par les droites d'équation
+```{math}
+:class: align-center
+3y = 4x + 24, \quad 12x + 5y = 33 \quad \text{et} \quad 3x + 4y + 11 = 0.
+```
+
+```{solution}
+Centre: $C\left(-\dfrac{11}{10}; \dfrac{17}{10}\right)$; rayon: $r = \dfrac{29}{10}$
+```
+
+## Solutions
+
+```{blocks} solution
+:class: allow-break-inside
+```
+

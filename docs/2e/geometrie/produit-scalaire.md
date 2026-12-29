@@ -361,15 +361,21 @@ render.projection = el => {
 };
 </script>
 
-````{admonition} Théorème
+`````{admonition} Théorème
 :class: note
 Dans un repère orthonormé, la **projection orthogonale** d'un vecteur $\vec{u}$
 sur un autre vecteur $\vec{v}$ est le vecteur $\vec{u}'$ donné par
-```{math}
-:class: align-center
-\vec{u}' = \frac{\vec{u} \cdot \vec{v}}{\| \vec{v} \|^2} \cdot \vec{v}
-```
+
+````{list-grid} 1fr 1fr
+- ```{math}
+  :class: align-center
+  \vec{u}' = \frac{\vec{u} \cdot \vec{v}}{\| \vec{v} \|^2} \cdot \vec{v}
+  ```
+- ```{jsxgraph} proj
+  :style: width: 100%; border: none;
+  ```
 ````
+`````
 
 `````{admonition} Démonstration
 :class: attention, dropdown
@@ -536,6 +542,48 @@ render.demoProj = el => {
     board.create('angle', [B, A, P], {
       withLabel: true, name: '\\(\\varphi\\)', radius: 0.8, fillOpacity: 0.2,
     });
+  });
+};
+render.proj = el => {
+  return initBoard(el, [attrs.screen, {
+    boundingbox: [-3, 4.5, 9, -1],
+    pan: {enabled: false}, zoom: {enabled: false}, showFullscreen: true,
+    axis: false, grid: false,
+    defaults: {
+      segment: {dash: 2, strokeWidth: 1},
+      angle: {
+        withLabel: false, radius: 0.3, fillOpacity: 0,
+      },
+    },
+  }], board => {
+    const A = board.create('point', [0,0], {
+      name: `\\(A\\)`, label: {offset: [-10, 20]},
+    });
+    const B = board.create('point', [6, 1], {
+      name: `\\(B\\)`, label: {offset: [-10, 20]},
+    });
+    const P = board.create('point', [4, 4], {
+      name: `\\(P\\)`, label: {offset: [0, 10]},
+      highlight: true, fixed: false, size: 1, strokewidth: 1,
+      highlightStrokeWidth: 14, highlightStrokeOpacity: 0.2,
+      highlightStrokeColor: JXG.palette.blue, highlightFillColor: JXG.palette.blue
+    });
+    board.create('line', [A, B], {dash: 3});
+    const AB = board.create('arrow', [A, B], {
+      name: `\\(\\vec{v}\\)`,
+      label: {position: '0.55fr right', distance: 2.5},
+    });
+    const AP = board.create('arrow', [A, P], {
+      name: `\\(\\vec{u}\\)`,
+    });
+    const Pd = board.create('orthogonalprojection', [P, AB], {
+      withLabel: false,
+    });
+    const APd = board.create('arrow', [A, Pd], {
+      name: `\\(\\vec{u}'\\)`, strokeColor: JXG.palette.red,
+      label: {strokeColor: JXG.palette.red, position: '0.5fr left', distance: 0.5},
+    });
+    board.create('segment', [P, Pd], {dash: 3});
   });
 };
 </script>
