@@ -25,7 +25,7 @@ une **longueur** (distance entre l'origine et l'extrémité de la flèche), une
 ```
 
 ````{container} frame
-# Exemple {num2}`exemple`
+# Exemple {num2}`exemple:1-vect-1`
 
 ```{list-grid} 1fr 1fr
 - Voici plusieurs représentations du même vecteur $\vec{v}$. En effet, tous ces
@@ -248,12 +248,12 @@ render.produit = el => {
   2.  Exprimer les vecteurs $\vec{a}$, $\vec{b}$ et $\vec{c}$ par les vecteurs
       $\vec{d}$ et $\vec{e}$.
 - ```{figure} images/hexagone.png
-  :width: 100%
+  :width: 60%
   ```
 ````
 
 ```{block} solution
-{.lower-alpha-paren}
+{.lower-alpha-paren .columns-2}
 1. $\vec{c}=-\vec{b}$, $\vec{d}=-\vec{a}$, $\vec{e}=\vec{b}-\vec{a}$
 2. $\vec{a}=-\vec{d}$, $\vec{b}=\vec{e}-\vec{d}$, $\vec{c}=\vec{d}-\vec{e}$
 ```
@@ -262,7 +262,7 @@ render.produit = el => {
 
 Soient les vecteurs $\vec{a}$, $\vec{b}$, $\vec{c}$ et $\vec{d}$.
 ```{figure} images/operations.png
-:width: 80%
+:width: 70%
 ```
 Tracez les vecteurs suivants dans votre cahier en utilisant le quadrillage.
 
@@ -277,7 +277,7 @@ Tracez les vecteurs suivants dans votre cahier en utilisant le quadrillage.
 8. $2\vec{c}-(\vec{a}-\vec{d})$
 
 ```{block} solution
-{.lower-alpha-paren}
+{.lower-alpha-paren .columns-2}
 1.  5 unités vers la gauche et 6 vers le bas
 2.  13 unités vers la gauche et 6 vers le haut
 3.  15 unités vers la gauche et 6 vers le haut
@@ -298,7 +298,7 @@ tracez le vecteur $\vec{r}$ pour que
 2. $\vec{b}-\vec{r}=\vec{c}$
 
 ```{block} solution
-Voir la correction commune.
+Correction en commun.
 ```
 
 ### Exercice {num2}`exercice:1-vect-ex4`
@@ -308,7 +308,7 @@ vecteurs, par exemple $\vec{h}+\vec{a}=\vec{g}$. Déterminez au moins 5 autres
 sommes (ou différences) possibles.
 
 ```{figure} images/sommes.png
-:width: 80%
+:width: 70%
 ```
 
 ```{block} solution
@@ -350,6 +350,7 @@ Le bateau doit naviger avec un angle de $101.5^{\circ}$ par rapport au sens du
 courant.
 ```
 
+{.page-break}
 ## Composantes d'un vecteur
 
 `````{admonition} Définition
@@ -357,9 +358,9 @@ courant.
 
 ````{list-grid} 1fr 1fr
 - Le **vecteur position** $\overrightarrow{OP}$ d'un point $P(x_p;y_p)$ est le
-  vecteur qui représente la translation de l'origine vers le point $P$. Le vecteur
-  position correspondant, ainsi que tous les vecteurs de même longueur, de même
-  direction et de même sens, s'écrit
+  vecteur qui représente la translation de l'origine vers le point $P$. Le
+  vecteur position correspondant, ainsi que tous les vecteurs de même longueur,
+  de même direction et de même sens, s'écrit
   $\overrightarrow{OP}=\begin{pmatrix} x_p\\ y_p \end{pmatrix}$.
 
   $x_p$ et $y_p$ sont les **composantes** du vecteur $\overrightarrow{OP}$.
@@ -372,39 +373,79 @@ courant.
 ````{container} frame noprint
 # Exemple {num2}`exemple`
 
-Voici plusieurs représentations d'un seul et même vecteur
-$\vec{v} = \begin{pmatrix} 3\\ 2\\ \end{pmatrix}$
-
-En effet, ils ont tous la même longueur, la même direction et le même sens.
+Reprenons les vecteurs de l'{numref}`exemple%s<exemple:1-vect-1>`,
+$\vec{v} = \begin{pmatrix} 3\\ 2\\ \end{pmatrix}$.
 
 ```{jsxgraph} vect1
-:style: width: 50%;
+:style: width: 50%; border: none;
 ```
 ````
 
-```{admonition} Propriétés
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:1-vect-ex7>` et
+{numref}`exercice %s<exercice:1-vect-ex8>`.
+```
+
+````{admonition} Théorème
 :class: note
+Soient deux points $A(a_1;a_2)$ et $B(b_1;b_2)$ alors
 
-# Somme de deux vecteurs
+```{math}
+:class: align-center
+\overrightarrow{AB} = \begin{pmatrix} b_1-a_1 \\ b_2-a_2 \end{pmatrix}
+```
+````
 
-$\vec{a} + \vec{b} = \begin{pmatrix} a_1\\ a_2\\ \end{pmatrix} + \begin{pmatrix} b_1\\ b_2\\ \end{pmatrix} = \begin{pmatrix} a_1 + b_1\\ a_2 + a_2\\ \end{pmatrix}$
+`````{admonition} Démonstration
+:class: attention, dropdown
+````{list-grid} 1fr 1fr
+-   $$\overrightarrow{AB} &= - \overrightarrow{OA} + \overrightarrow{OB} \\
+     &= \overrightarrow{OB} - \overrightarrow{OA} \\
+     &= \begin{pmatrix} b_1 \\ b_2 \end{pmatrix} - \begin{pmatrix}a_1 \\ a_2 \end{pmatrix} \\
+     &= \begin{pmatrix} b_1-a_1 \\ b_2-a_2 \end{pmatrix}
+     $$
+-   ```{jsxgraph} vect5
+    :style: width: 80%; border: none;
+    ```
+````
+`````
 
-# Différence de deux vecteurs
+````{container} frame noprint
+# Exemple {num2}`exemple`
 
-$\vec{a} - \vec{b} = \begin{pmatrix} a_1\\ a_2\\ \end{pmatrix} - \begin{pmatrix} b_1\\ b_2\\ \end{pmatrix} = \begin{pmatrix} a_1 - b_1\\ a_2 - a_2\\ \end{pmatrix}$
+Soient trois points $A(4; -3)$, $B(0, 7)$ et $C(-5; 6)$.
 
-# Vecteur opposé
+$\overrightarrow{AB} = \begin{pmatrix} 0 \\ 7 \end{pmatrix} - \begin{pmatrix} 4 \\ -3 \end{pmatrix} = \begin{pmatrix} 0-4 \\ 7-(-3) \end{pmatrix} = \begin{pmatrix} -4 \\ 10 \end{pmatrix}$
 
-Si $\vec{a} = \begin{pmatrix} a_1\\ a_2\\ \end{pmatrix}$, alors $-\vec{a} = \begin{pmatrix} -a_1\\ -a_2\\ \end{pmatrix}$
+$\overrightarrow{AC} = \begin{pmatrix} -5 \\ 6 \end{pmatrix} - \begin{pmatrix} 4 \\ -3 \end{pmatrix} = \begin{pmatrix} -5-4 \\ 6-(-3) \end{pmatrix} = \begin{pmatrix} -9 \\ 9 \end{pmatrix}$
 
-# Vecteur nul
+$\overrightarrow{BC} = \begin{pmatrix} -5 \\ 6 \end{pmatrix} - \begin{pmatrix} 0 \\ 7 \end{pmatrix} = \begin{pmatrix} -5-0 \\ 6-7 \end{pmatrix} = \begin{pmatrix} -5 \\ -1 \end{pmatrix}$
 
-$\vec{0} = \begin{pmatrix} 0\\ 0\\ \end{pmatrix}$
+$\overrightarrow{BA} = \begin{pmatrix} 4 \\ -3 \end{pmatrix} - \begin{pmatrix} 0 \\ 7 \end{pmatrix} = \begin{pmatrix} 4-0 \\ -3-7 \end{pmatrix} = \begin{pmatrix} 4 \\ -10 \end{pmatrix}$
 
+Remarque: $\overrightarrow{AB} = -\overrightarrow{BA}$
+````
+
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:1-vect-ex9>`.
+```
+
+````{admonition} Propriétés
+:class: note
+```{list-grid} 1fr 1fr
+- # Somme de deux vecteurs
+  $\vec{a} + \vec{b} = \begin{pmatrix} a_1\\ a_2\\ \end{pmatrix} + \begin{pmatrix} b_1\\ b_2\\ \end{pmatrix} = \begin{pmatrix} a_1 + b_1\\ a_2 + a_2\\ \end{pmatrix}$
+- # Différence de deux vecteurs
+  $\vec{a} - \vec{b} = \begin{pmatrix} a_1\\ a_2\\ \end{pmatrix} - \begin{pmatrix} b_1\\ b_2\\ \end{pmatrix} = \begin{pmatrix} a_1 - b_1\\ a_2 - a_2\\ \end{pmatrix}$
+- # Vecteur opposé
+  Si $\vec{a} = \begin{pmatrix} a_1\\ a_2\\ \end{pmatrix}$, alors $-\vec{a} = \begin{pmatrix} -a_1\\ -a_2\\ \end{pmatrix}$
+- # Vecteur nul
+  $\vec{0} = \begin{pmatrix} 0\\ 0\\ \end{pmatrix}$
+```
 # Produit d'un vecteur par un nombre réel $r$
 
 $r \cdot \vec{a} =  r \cdot \begin{pmatrix} a_1\\ a_2\\ \end{pmatrix} = \begin{pmatrix} r \cdot a_1\\ r \cdot a_2\\ \end{pmatrix}$
-```
+````
 
 ````{container} frame noprint
 # Exemple {num2}`exemple`
@@ -422,7 +463,10 @@ $\vec{b} = \begin{pmatrix} -1\\ 4\\ \end{pmatrix}$ et $r = 3$.
 ````
 
 ```{container} frame noprint instructor
--> ajouter les exercices 7 à 10?
+-> {numref}`exercice %s<exercice:1-vect-ex10>`,
+{numref}`exercice %s<exercice:1-vect-ex11>`,
+{numref}`exercice %s<exercice:1-vect-ex12>` et
+{numref}`exercice %s<exercice:1-vect-ex13>`.
 ```
 
 `````{admonition} Définition
@@ -453,13 +497,21 @@ En regardant les deuxièmes coordonnées: $3 = k \cdot 4 \implies k = \dfrac{3}{
 Ce qui n'est pas possible.
 ````
 
-```{admonition} Définition
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:1-vect-ex14>`.
+```
+
+````{admonition} Définition
 :class: note
 Soient les vecteurs $\vec{u}= \begin{pmatrix} u_1\\ u_2 \end{pmatrix}$ et
 $\vec{v}= \begin{pmatrix} v_1\\ v_2 \end{pmatrix}$. Le **déterminant** de
 $\vec{u}$ et $\vec{v}$ est le nombre réel
-$$Det(\vec{u}, \vec{v}) = \begin{vmatrix} u_1 & v_1 \\ u_2 & v_2 \end{vmatrix} = u_1v_2 - u_2v_1.$$
+
+```{math}
+:class: align-center
+Det(\vec{u}, \vec{v}) = \begin{vmatrix} u_1 & v_1 \\ u_2 & v_2 \end{vmatrix} = u_1v_2 - u_2v_1
 ```
+````
 
 ````{admonition} Théorème
 :class: note
@@ -470,6 +522,71 @@ Soient deux vecteurs $\vec{u}$ et $\vec{v}$.
 \vec{u} \text{ et } \vec{v} \text{ sont colinéaires } \iff Det(\vec{u}, \vec{v}) = 0
 ```
 ````
+
+`````{container} frame noprint
+# Exemple {num2}`exemple`
+
+{.lower-alpha-paren}
+1.  ````{list-grid} 1fr 1fr
+    - Soient les vecteurs $\vec{u} = \begin{pmatrix} -3 \\2 \\ \end{pmatrix}$ et
+      $\vec{v} = \begin{pmatrix} 6 \\-4 \\ \end{pmatrix}$.
+
+      $$Det(\vec{u}, \vec{v}) &= \begin{vmatrix} -3 & 6 \\ 2 & -4 \end{vmatrix} \\
+      &= -3 \cdot (-4) - 2 \cdot 6 = 12 - 12 = 0$$
+
+      $\vec{u}$ et $\vec{v}$ sont colinéaires.
+    - ```{jsxgraph} vect3
+      :style: width: 80%; border: none;
+      ```
+    ````
+2.  ````{list-grid} 1fr 1fr
+    - Soient les vecteurs $\vec{u} = \begin{pmatrix} 1\\4 \\ \end{pmatrix}$ et
+      $\vec{v} = \begin{pmatrix} 5 \\2 \\ \end{pmatrix}$.
+
+      $$Det(\vec{u}, \vec{v}) &= \begin{vmatrix} 1 & 5 \\ 4 & 2 \end{vmatrix} \\
+      &= 1 \cdot 2 - 4 \cdot 5 = 2 - 20 =  -18 \neq 0$$
+
+      $\vec{u}$ et $\vec{v}$ ne sont pas colinéaires.
+    - ```{jsxgraph} vect4
+      :style: width: 80%; border: none;
+      ```
+    ````
+`````
+
+`````{container} frame
+# Remarque
+
+La notation des composantes d'un vecteur est toujours liée à une base du plan
+(un couple de vecteurs non colinéaires). La base utilisée habituellement dans
+le plan est composée des vecteurs:
+
+```{math}
+:class: align-center
+\vec{e_1} = \begin{pmatrix} 1 \\0 \\ \end{pmatrix} \text { et }
+\vec{e_2} = \begin{pmatrix} 0 \\1 \\ \end{pmatrix}
+```
+
+Soit $\vec{v} = 3 \cdot \vec{e_1} + 2 \cdot \vec{e_2} = \begin{pmatrix} 3\\ 2\\ \end{pmatrix}$.
+
+````{list-grid} 1fr 1fr
+- # Base du plan
+  ```{jsxgraph} exBase1
+  :style: width: 70%; border: none;
+  ```
+- # Base orthonormée du plan
+  ```{jsxgraph} exBase2
+  :style: width: 70%; border: none;
+  ```
+````
+`````
+
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:1-vect-ex15>`,
+{numref}`exercice %s<exercice:1-vect-ex16>`,
+{numref}`exercice %s<exercice:1-vect-ex17>`,
+{numref}`exercice %s<exercice:1-vect-ex18>` et
+{numref}`exercice %s<exercice:1-vect-ex19>`.
+```
 
 
 <script type="module">
@@ -515,17 +632,562 @@ render.vectPos = el => {
     board.create('segment', [P, yp], {dash: 2,});
   });
 };
-
 render.vect1 = el => {
   return initBoard(el, battrs, board => {
-    board.create('arrow', [[0, 0], [3,2]], {name: `\\(\\vec{v_1}\\)`});
-    board.create('arrow', [[-4,-1], [-1,1]], {name: `\\(\\vec{v_2}\\)`});
-    board.create('arrow', [[-5, 1], [-2,3]], {name: `\\(\\vec{v_3}\\)`});
-    board.create('arrow', [[-2,2], [1,4]], {name: `\\(\\vec{v_4}\\)`});
+    board.create('arrow', [[0, 0], [3,2]], {name: `\\(\\vec{v}\\)`});
+    board.create('arrow', [[-4,-1], [-1,1]], {name: `\\(\\vec{v}\\)`});
+    board.create('arrow', [[-5, 1], [-2,3]], {name: `\\(\\vec{v}\\)`});
+    board.create('arrow', [[-2,2], [1,4]], {name: `\\(\\vec{v}\\)`});
+  });
+};
+render.vect3 = el => {
+  return initBoard(el, [attrs.print, {boundingBox: [-4, 3, 7, -5],
+    }], board => {
+    board.create('arrow', [[0, 0], [-3,2]], {
+      name: `\\(\\vec{u}\\)`, label: {position: '0.45fr right', offset: [0, -5]},
+    });
+    board.create('arrow', [[0,0], [6,-4]], {
+      name: `\\(\\vec{v}\\)`, label: {position: '0.45fr right', offset: [0, -5]},
+    });
+  });
+};
+render.vect4 = el => {
+  return initBoard(el, [attrs.print, {boundingBox: [-2, 5, 7, -1],
+    }], board => {
+    board.create('arrow', [[0, 0], [1,4]], {
+      name: `\\(\\vec{u}\\)`, label: {position: '0.5fr right'},
+    });
+    board.create('arrow', [[0,0], [5,2]], {
+      name: `\\(\\vec{v}\\)`, label: {position: '0.5fr right'},
+    });
+  });
+};
+render.vect5 = el => {
+  return initBoard(el, [attrs.print, {boundingBox: [-2, 4, 5, -1],
+    axis: true,
+    defaultAxes: {
+      x: {
+        withLabel: false,
+        ticks: {
+          drawLabels: false, insertTicks: false, ticksDistance: 1, minorTicks: 0,
+        },
+      },
+      y: {
+        withLabel: false,
+        ticks: {
+          drawLabels: false, insertTicks: false, ticksDistance: 1, minorTicks: 0,
+        },
+      },
+    },
+    }], board => {
+    const O = board.create('point', [0, 0], {
+      name: `\\(O\\)`, withLabel: true,
+      label: {anchorX: 'right', anchorY: 'top', offset: [-5, -5]},
+    });
+    const A = board.create('point', [4, 1], {
+      name: `\\(A\\)`, withLabel: true,
+      label: {anchorY: 'middle', offset: [0, 0]},
+    });
+    const B = board.create('point', [-1, 3], {
+      name: `\\(B\\)`, withLabel: true,
+      label: {anchorX: 'middle', anchorY: 'bottom', offset: [0, 0]},
+    });
+    board.create('arrow', [O, A], {
+      name: `\\(\\overrightarrow{OA}\\)`,
+      label: {position: '0.45fr left', offset: [0, -10]},
+      dash: 2,
+    });
+    board.create('arrow', [O, B], {
+      name: `\\(\\overrightarrow{OB}\\)`,
+      label: {position: '0.45fr left', offset: [-5, 0]},
+      dash: 2,
+    });
+    board.create('arrow', [A, B], {
+      name: `\\(\\overrightarrow{AB}\\)`,
+      label: {position: '0.5fr right', offset: [-10, -5]},
+    });
+  });
+};
+render.exBase1 = el => {
+  return initBoard(el, [attrs.print, {boundingBox: [-2, 4, 4, -2],
+    axis: false, grid: false,
+      defaults: {
+        parallel: {strokeOpacity: 0.1},
+      },
+    }],  board => {
+    const incl = 6;
+    const Ox = board.create('axis', [[0, 0], [incl, 1]], {
+      ticks: {
+        drawLabels: false, insertTicks: false, ticksDistance: 0, minorTicks: 0,
+      },
+    });
+    const Oy = board.create('axis', [[0, 0], [1, incl]], {
+      ticks: {
+        drawLabels: false, insertTicks: false, ticksDistance: 0, minorTicks: 0},
+    });
+    const alpha = Math.atan(1/incl);
+    const beta = Math.PI/2 - alpha;
+    const a = 1;
+    const b = 1;
+    const e1 = [a * Math.cos(alpha), a * Math.sin(alpha)];
+    const e2 = [b * Math.cos(beta), b * Math.sin(beta)];
+
+    for (let i = -3; i < 5; i ++) {
+      board.create('parallel', [Ox, [e1[0] + i * e2[0], e1[1] + i * e2[1]]]);
+      board.create('parallel', [Oy, [i * e1[0] + e2[0], i * e1[1] +e2[1]]]);
+    }
+
+    board.create('arrow', [[0, 0], [e1[0],e1[1]]], {
+      name: `\\(\\vec{e_1}\\)`,
+      label: {position: '0.4fr right', offset: [0, -3]},
+    });
+    board.create('arrow', [[0,0], [e2[0], e2[1]]], {
+      name: `\\(\\vec{e_2}\\)`, label: {offset: [-3, 0]},
+    });
+    board.create('arrow', [[0,0], [3*e1[0]+2*e2[0], 3*e1[1]+2*e2[1]]], {
+      name: `\\(\\vec{v}\\)`,
+    });
+  });
+};
+render.exBase2 = el => {
+  return initBoard(el, [attrs.print, {boundingBox: [-2, 4, 4, -2],
+    defaultAxes: {
+      x: {
+        withLabel: false,
+        ticks: {
+          drawLabels: false, insertTicks: false, ticksDistance: 1, minorTicks: 0,
+        },
+      },
+      y: {
+        withLabel: false,
+        ticks: {
+          drawLabels: false, insertTicks: false, ticksDistance: 1, minorTicks: 0,
+        },
+      },
+    },
+  }], board => {
+    board.create('arrow', [[0, 0], [1,0]], {
+      name: `\\(\\vec{e_1}\\)`,
+      label: {position: '0.5fr right', offset: [0, -3]},
+    });
+    board.create('arrow', [[0,0], [0,1]], {
+      name: `\\(\\vec{e_2}\\)`, label: {offset: [-3, 0]},
+    });
+    board.create('arrow', [[0,0], [3,2]], {name: `\\(\\vec{v}\\)`});
   });
 };
 </script>
 
+{.page-break}
+## Exercices
+
+### Exercice {num2}`exercice:1-vect-ex7`
+
+Tracez trois représentants des vecteurs suivants dans un système d'axes.
+
+{.lower-alpha-paren .columns-3}
+1. $\vec{a} = \begin{pmatrix} 4 \\4 \\ \end{pmatrix}$
+2. $\vec{b} = \begin{pmatrix} 2 \\-3 \\ \end{pmatrix}$
+3. $\vec{c} = \begin{pmatrix} -2 \\-5 \\ \end{pmatrix}$
+
+```{block} solution
+{.lower-alpha-paren}
+Contrôle individuel.
+```
+
+### Exercice {num2}`exercice:1-vect-ex8`
+
+Tracez les points $A(2;-3)$, $B(1;4)$ et $C(-1;-2)$ dans un système d'axes et
+déterminez les composantes des vecteurs suivants.
+
+{.lower-alpha-paren .columns-4}
+1. $\overrightarrow{AB}$
+2. $\overrightarrow{BC}$
+3. $\overrightarrow{CA}$
+4. $\overrightarrow{BA}$
+
+```{block} solution
+{.lower-alpha-paren .columns-3}
+1. $\overrightarrow{AB}= \begin{pmatrix} -1\\ 7\\ \end{pmatrix}$
+2. $\overrightarrow{BC}= \begin{pmatrix} -2\\ -6\\ \end{pmatrix}$
+3. $\overrightarrow{CA}= \begin{pmatrix} 3\\ -1\\ \end{pmatrix}$
+4. $\overrightarrow{BA}= \begin{pmatrix} 1\\ -7\\ \end{pmatrix}$
+```
+
+### Exercice {num2}`exercice:1-vect-ex9`
+
+Déterminez, par calcul, les composantes du vecteur $\overrightarrow{AB}$.
+
+{.lower-alpha-paren .columns-2}
+1. $A(6;-2)$ et $B(1;5)$
+2. $A(2;7)$ et $B(-3;-3)$
+3. $A(-4;1)$ et $B(5;5)$
+4. $A(4.5;6.5)$ et $B(10.5;5.5)$
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1. $\overrightarrow{AB}=\begin{pmatrix} -5\\ 7\\ \end{pmatrix}$
+2. $\overrightarrow{AB}=\begin{pmatrix} -5\\ -10\\ \end{pmatrix}$
+3. $\overrightarrow{AB}=\begin{pmatrix} 9\\ 4\\ \end{pmatrix}$
+4. $\overrightarrow{AB}=\begin{pmatrix} 6\\ -1\\ \end{pmatrix}$
+```
+
+### Exercice {num2}`exercice:1-vect-ex10`
+
+Soient les vecteurs $\vec{a}=\begin{pmatrix} 4.5\\ -3\\ \end{pmatrix}$,
+$\vec{b}=\begin{pmatrix} -7\\ 6\\ \end{pmatrix}$ et
+$\vec{c}=\begin{pmatrix} 1\\ 2\\ \end{pmatrix}$, déterminez les vecteurs
+suivants:
+
+{.lower-alpha-paren .columns-3}
+1.  $\vec{a}+3\vec{c}=$
+2.  $\vec{c}-4\vec{a}=$
+3.  $\vec{a}+\vec{c}+\vec{b}=$
+4.  $5\vec{b}+3\vec{a}=$
+5.  $\vec{a}-\vec{a}=$
+6.  $6\vec{a}-3\vec{c}+\vec{b}=$
+
+```{block} solution
+{.lower-alpha-paren .columns-6}
+1. $\begin{pmatrix} 7.5\\ 3\\ \end{pmatrix}$
+2. $\begin{pmatrix} -17\\ 14\\ \end{pmatrix}$
+3. $\begin{pmatrix} -1.5\\ 5\\ \end{pmatrix}$
+4. $\begin{pmatrix} -21.5\\ 21\\ \end{pmatrix}$
+5. $\begin{pmatrix} 0\\ 0\\ \end{pmatrix}$
+6. $\begin{pmatrix} 17\\ -18\\ \end{pmatrix}$
+```
+
+### Exercice {num2}`exercice:1-vect-ex11`
+
+Soit la translation donnée par le vecteur
+$\vec{t}=\begin{pmatrix} 4 \\-1 \\ \end{pmatrix}$ et le quadrilatère $ABCD$ avec
+les sommets $A(4;3)$, $B(-5;1)$, $C(-3;-5)$ et $D(3;-5)$.
+
+{.lower-alpha-paren}
+1.  Déterminez, par calcul, les sommets de l'image $A'B'C'D'$ du quadrilatère
+    $ABCD$ par la translation $\vec{t}$.
+2. Contrôler votre résultat en traçant le quadrilatère $ABCD$ et son image
+    $A'B'C'D'$ obtenue par la translation $\vec{t}$.
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1. $A'(8;2)$, $B'(-1;0)$, $C'(1;-6)$ et $D'(7;-6)$
+2. Contrôle individuel.
+```
+
+{.avoid-break-inside}
+### Exercice {num2}`exercice:1-vect-ex12`
+
+Une translation déplace le triangle $ABC$ vers le triangle $A'B'C'$. Les points
+$A(0;-2)$, $B(4;0)$, $C(3;3)$ et $A'(-5;2)$ sont donnés.
+
+{.lower-alpha-paren}
+1.  Déterminez, par calcul, le vecteur de translation $\vec{t}$.
+2.  Déterminez, par calcul, les coordonnées de $B'$ et $C'$.
+
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1. $\vec{t}=\begin{pmatrix} -5\\ 4\\ \end{pmatrix}$
+2. $B'(-1;4)$ et $C'(-2;7)$.
+```
+
+### Exercice {num2}`exercice:1-vect-ex13`
+
+Dans un parallélogramme $ABCD$ sont donnés les points $A$, $B$ et $C$.
+Déterminez le point $D$ ainsi que le point d'intersection des diagonales $E$.
+
+{.lower-alpha-paren}
+1. $A(-2;-5)$, $B(3;-1)$ et $C(0;4)$
+2. $A(-4;-4)$, $B(4;-2)$ et $C(6;7)$
+
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1. $D(-5;0)$ et $E(-1;-0.5)$
+2. $D(-2;5)$ et $E(1;1.5)$
+```
+
+### Exercice {num2}`exercice:1-vect-ex14`
+
+Déterminez si les vecteurs sont colinéaires, c'est-à-dire, trouvez $k$ tel
+que $\vec{u} = k \cdot \vec{v}$.
+
+{.lower-alpha-paren .columns-2}
+1.  $\vec{u} = \begin{pmatrix} 3\\ 9\\ \end{pmatrix}$ et
+    $\vec{v} = \begin{pmatrix} -1\\ -3\\ \end{pmatrix}$
+2.  $\vec{u} = \begin{pmatrix} 2\\ -1\\ \end{pmatrix}$ et
+    $\vec{v} = \begin{pmatrix} 1\\ -2\\ \end{pmatrix}$
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1. colinéaires
+2. non colinéaires
+```
+
+### Exercice {num2}`exercice:1-vect-ex15`
+
+Calculez le déterminant pou déterminer si les vecteurs suivants sont
+colinéaires.
+
+```{list-grid} 1fr 1fr 1fr
+- $\vec{a} = \begin{pmatrix} \frac{21}{2}\\ -15 \end{pmatrix}$
+- $\vec{b} = \begin{pmatrix} -\frac{7}{12}\\ \frac{5}{6} \end{pmatrix}$
+- $\vec{c} = \begin{pmatrix} \frac{8}{3}\\ -4 \end{pmatrix}$
+```
+
+
+```{block} solution
+$\vec{a}$ et $\vec{b}$ sont colinéaires.
+```
+
+### Exercice {num2}`exercice:1-vect-ex16`
+
+Déterminez parmi les vecteurs ci-dessous ceux qui sont colinéaires.
+
+```{list-grid} 1fr 1fr 1fr 1fr
+- $\vec{f}=\begin{pmatrix} 1\\ 3\\ \end{pmatrix}$
+- $\vec{m}=\begin{pmatrix} 6\\ -4\\ \end{pmatrix}$
+- $\vec{g}=\begin{pmatrix} 0\\ -1\\ \end{pmatrix}$
+- $\vec{n}=\begin{pmatrix} 1\\ -\frac{3}{2}\\ \end{pmatrix}$
+- $\vec{h}=\begin{pmatrix} -2\\ 3\\ \end{pmatrix}$
+- $\vec{o}=\begin{pmatrix} -\frac{1}{9}\\ -\frac{1}{3}\\ \end{pmatrix}$
+- $\vec{l}=\begin{pmatrix} 2\\ 6\\ \end{pmatrix}$
+- $\vec{p}=\begin{pmatrix} 0\\ \frac{2}{3}\\ \end{pmatrix}$
+```
+
+```{block} solution
+$\vec{f}$, $\vec{l}$ et $\vec{o}$ sont colinéaires.<br>
+$\vec{p}$ et $\vec{g}$ sont colinéaires.<br>
+$\vec{h}$ et $\vec{n}$ sont colinéaires.
+```
+
+### Exercice {num2}`exercice:1-vect-ex17`
+
+Les vecteurs suivants sont donnés:
+
+```{list-grid} 1fr 1fr 1fr 1fr
+- $\vec{v_1}=\begin{pmatrix} -1\\ 3\\ \end{pmatrix}$
+- $\vec{v_2}=\begin{pmatrix} 5\\ 3\\ \end{pmatrix}$
+- $\vec{v_3}=\begin{pmatrix} 0\\ -2\\ \end{pmatrix}$ et
+- $\vec{v_4}=\begin{pmatrix} 3\\ 4\\ \end{pmatrix}$.
+```
+
+Isolez le vecteur $\vec{v}$ dans les équations suivantes et déterminez ses
+composantes.
+
+{.lower-alpha-paren .columns-2}
+1. $\vec{v}+2\vec{v_2}-5\vec{v_1}=\vec{0}$
+2. $\frac{5}{3}\vec{v}+\frac{3}{2}\vec{v_4}=\vec{v_3}-2\vec{v_2}$
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1. $\vec{v}=\begin{pmatrix} -15\\ 9\\ \end{pmatrix}$
+2. $\vec{v}=\begin{pmatrix} -\frac{87}{10}\\ -\frac{42}{5}\\ \end{pmatrix}$
+```
+
+### Exercice {num2}`exercice:1-vect-ex18`
+
+{.lower-alpha-paren}
+1. Représentez les vecteurs suivants, dont les composantes sont données
+    relativement à la base $B = (\vec{e_1}, \vec{e_2})$.
+
+    ```{list-grid} 1fr 1fr 1fr 1fr
+    - $\vec{a}=\begin{pmatrix} 2\\ 0\\ \end{pmatrix}$
+    - $\vec{b}=\begin{pmatrix} 1\\ 3\\ \end{pmatrix}$
+    - $\vec{c}=\begin{pmatrix} -2\\ -1\\ \end{pmatrix}$
+    - $\vec{d}=\begin{pmatrix} 0\\ -3\\ \end{pmatrix}$
+    ```
+2. Représentez
+    $\vec{v} = \vec{d} - \vec{c}$ et  $\vec{w}= \dfrac{3}{2}\vec{a} + \dfrac{1}{3}\vec{d}$.
+
+
+```{figure} images/base.png
+:width: 70%
+```
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1. Comparez avec votre voisin.
+2. $\vec{v}=\begin{pmatrix} 2\\ -2\\ \end{pmatrix}$
+   $\vec{w}=\begin{pmatrix} 3\\ -1\\ \end{pmatrix}$
+```
+
+### Exercice {num2}`exercice:1-vect-ex19`
+
+Les points $P$, $Q$ et $R$ ci-dessous sont-ils alignés?
+
+{.lower-alpha-paren .columns-2}
+1. $P(5;2)$, $Q(6;-3)$ et $R(7;8)$
+2. $P(5;-6)$, $Q(3;8)$ et $R(-1;36)$
+
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1. non
+2. oui
+```
+
+
+{.page-break}
+## Norme d'un vecteur
+
+```{admonition} Définition
+:class: note
+La longueur d'un vecteur $\vec{v}$ est appelée la **norme** du vecteur
+$\vec{v}$, notée $\|\vec{v}\|$.
+```
+
+````{admonition} Théorème
+:class: note
+Soit $\vec{v} = \begin{pmatrix} v_1\\ v_2\\ \end{pmatrix}$.
+Dans un repère orthonormé,
+
+```{math}
+:class: align-center
+\| \vec{v} \| = \sqrt{v_1^2 + v_2^2}
+```
+````
+
+```{container} frame noprint
+# Exemple {num2}`exemple`
+
+Soient les vecteurs $\vec{u} = \begin{pmatrix} 3\\ 5\\ \end{pmatrix}$,
+$\vec{v} = \begin{pmatrix} -4\\ 7\\ \end{pmatrix}$ et
+$\vec{w} = \begin{pmatrix} -5\\ 0\\ \end{pmatrix}$
+
+$\| \vec{u} \| = \sqrt{3^2 + 5^2} = \sqrt{9 + 25} = \sqrt{34} \simeq 5.8$
+
+$\| \vec{v} \| = \sqrt{(-4)^2 + 7^2} = \sqrt{16 + 49} = \sqrt{65} \simeq 8.1$
+
+$\| \vec{w} \| = \sqrt{(-5)^2 + 0^2} = \sqrt{25} = 5$
+```
+
+```{admonition} Définition
+:class: note
+Un **vecteur unitaire** est un vecteur de norme 1.
+```
+
+```{container} frame noprint
+# Exemple {num2}`exemple`
+
+{.lower-alpha-paren}
+1.  Soient les vecteur $\vec{u} = \begin{pmatrix} 1\\ 0\\ \end{pmatrix}$,
+    $\vec{v} = \begin{pmatrix} \frac{1}{2}\\ \frac{\sqrt{3}}{2}\\ \end{pmatrix}$
+    et $\vec{w} = \begin{pmatrix} 3\\ 4\\ \end{pmatrix}$, lesquels sont unitaires?
+
+    $\vec{u}$ est un vecteur unitaire: $\| \vec{u} \| = \sqrt{1^2 + 0^2} = \sqrt{1} = 1$
+
+    $\vec{v}$ est un vecteur unitaire: $\|\vec{v}\| = \sqrt{\left(\frac{1}{2}\right)^2 + \left(\frac{\sqrt{3}}{2}\right)^2} = \sqrt{\dfrac{1}{4} + \dfrac{3}{4}} = \sqrt{\dfrac{4}{4}} = \sqrt{1} = 1$
+
+    $\vec{w}$ n'est pas un vecteur unitaire: $\|\vec{w}\| = \sqrt{3^2 + (-4)^2} = \sqrt{9 + 16} = \sqrt{25} = 5 \neq 1$
+2.  Comment rendre $\vec{w}$ unitaire?
+
+    Il suffit de diviser chacune des composantes par sa norme.
+
+    $\vec{w}_{\text{unitaire}} = \dfrac{1}{\|\vec{w}\|} \cdot \vec{w}= \dfrac{1}{5} \cdot \begin{pmatrix} 3\\ -4\\ \end{pmatrix}= \begin{pmatrix} \frac{3}{5}\\ -\frac{4}{5}\\ \end{pmatrix}$
+
+    Vérification:<br>
+    $\|\vec{w}_{\text{unitaire}}\| = \sqrt{\left(\dfrac{3}{5}\right)^2 + \left(-\dfrac{4}{5}\right)^2} = \sqrt{\dfrac{9}{25} + \dfrac{16}{25}} = \sqrt{\dfrac{25}{25}}= \sqrt{1} = 1$
+```
+
+````{admonition} Théorème
+:class: note
+La distance entre deux points $A(x_A; y_A)$ et $B(x_B, y_B)$, notée $\delta(A, B)$ est la norme de $\overrightarrow{AB}$:
+
+```{math}
+:class: align-center
+\delta(A, B) = \| \overrightarrow{AB} \| = \sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}
+```
+````
+
+```{container} frame noprint
+# Exemple {num2}`exemple`
+
+Soient deux points $A(5; -6)$ et $B(7; 1)$.
+
+$\delta(A, B) = \sqrt{(7-5)^2 + (1 - (-6))^2} = \sqrt{2^2 + 7^2} = \sqrt{4 + 49} = \sqrt{53} \simeq 7.3$
+```
+
+````{admonition} Théorème
+:class: note
+Le milieu du segment $AB$, noté $M$ est:
+
+```{math}
+:class: align-center
+M(\dfrac{x_A + x_B}{2};\dfrac{y_A + y_B}{2})
+```
+````
+
+`````{admonition} Démonstration
+:class: attention, dropdown
+````{list-grid} 1fr 1fr
+-   $$\overrightarrow{OM} &= \overrightarrow{OA} + \dfrac{1}{2}\overrightarrow{AB} \\
+     &= \begin{pmatrix} x_A \\ y_A \end{pmatrix} + \dfrac{1}{2}\begin{pmatrix} x_B - x_A \\ y_B - y_A \end{pmatrix}  \\
+     &= \begin{pmatrix} x_A + \dfrac{x_B - x_A}{2} \\ y_A + \dfrac{y_B - y_A}{2} \end{pmatrix}\\
+     &= \begin{pmatrix} \dfrac{2x_A + x_B - x_A}{2} \\  \dfrac{2y_A + y_B - y_A}{2} \end{pmatrix}\\
+     &= \begin{pmatrix} \dfrac{x_A + x_B}{2} \\  \dfrac{y_A + y_B}{2} \end{pmatrix}\\
+     $$
+-   ```{jsxgraph} vect6
+    :style: width: 80%; border: none;
+    ```
+````
+`````
+
+```{container} frame noprint
+# Exemple {num2}`exemple`
+
+Soient deux points $A(3; 7)$ et $B(-4; 5)$.
+
+$M = \left (\dfrac{3 + (-4)}{2}; \dfrac{7 + 5}{2} \right) = (-\frac{1}{2}; 6)$
+```
+
+<script type="module">
+const {attrs, initBoard, JXG, render} = await tdoc.import('jsxgraph.js');
+const battrs = [attrs.print, {
+  boundingBox: [-2, 5, 5, -1],
+  axis: false,
+  pan: {enabled: false}, zoom: {enabled: false}, showFullscreen: true,
+  defaults: {arrow: {highlight: true,fixed: false},},
+  }];
+render.vect6 = el => {
+  return initBoard(el, battrs, board => {
+    const O = board.create('point', [0, 0], {
+      name: `\\(O\\)`, withLabel: true,
+      label: {anchorX: 'right', anchorY: 'top', offset: [-5, -5]},
+    });
+    const A = board.create('point', [4, 1], {
+      name: `\\(A\\)`, withLabel: true,
+      label: {anchorY: 'middle', offset: [0, 0]},
+    });
+    const B = board.create('point', [-1, 3], {
+      name: `\\(B\\)`, withLabel: true,
+      label: {anchorX: 'middle', anchorY: 'bottom', offset: [0, 0]},
+    });
+    const D = board.create('point', [3, 4]);
+    const M = board.create('point', [1.5, 2], {
+      name: `\\(M\\)`, withLabel: true,
+      label: {anchorX: 'middle', anchorY: 'bottom', offset: [0, 0]},
+    });
+    board.create('arrow', [O, A], {
+      name: `\\(\\overrightarrow{OA}\\)`,
+      label: {position: '0.45fr right', offset: [0, 0]},
+    });
+    board.create('arrow', [O, B], {
+      name: `\\(\\overrightarrow{OB}\\)`,
+      label: {position: '0.45fr left', offset: [-5, 0]},
+    });
+    board.create('arrow', [O, M], {
+      name: `\\(\\overrightarrow{OM}\\)`,
+      label: {position: '0.5fr left', offset: [0, 0]},
+    });
+    board.create('segment', [A, B], {dash: 2});
+    board.create('segment', [A, D], {dash: 2});
+    board.create('segment', [B, D], {dash: 2});
+  });
+};
+
+</script>
 
 <!--
 ````{admonition} Définition

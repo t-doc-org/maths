@@ -103,7 +103,7 @@ render.vecteurs4 = el => {
       name: `\\(\\vec{u}\\)`, label: {position: '0.5fr right'},
     });
     board.create('arrow', [[0,0], [5,2]], {
-      name: `\\(\\vec{v_2}\\)`, label: {position: '0.5fr right'},
+      name: `\\(\\vec{v}\\)`, label: {position: '0.5fr right'},
     });
   });
 };
