@@ -5,4 +5,5 @@
 
 ```{toctree}
 geometrie-vect-intro
+vecteurs
 ```

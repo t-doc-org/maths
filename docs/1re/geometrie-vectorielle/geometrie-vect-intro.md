@@ -31,7 +31,7 @@ passagers par une flèche.
     ```{solution}
     Comme le bateau va dans le même sens que le courant, les deux vitesses
     s'additionnent:
-    $V_{passager1} = v_{bateau} + v_{courant} = 20 + 5 = 25$ km/h
+    $v_{passager1} = v_{bateau} + v_{courant} = 20 + 5 = 25$ km/h
 
     Les passagers se déplacent dans le sens du courant à une vitesse de $25$
     km/h.
@@ -44,7 +44,7 @@ passagers par une flèche.
     ```{solution}
     Comme le bateau remonte le courant, il faut soustraire à la vitesse du
     bateau celle du courant:
-    $V_{passager2} = v_{bateau} - v_{courant} = 20 - 5 = 15$ km/h
+    $v_{passager2} = v_{bateau} - v_{courant} = 20 - 5 = 15$ km/h
 
     Les passagers se déplacent dans le sens opposé au courant à une vitesse de
     $15$ km/h.
