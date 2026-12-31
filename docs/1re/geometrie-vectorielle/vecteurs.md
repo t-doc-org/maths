@@ -1063,6 +1063,10 @@ $\| \vec{v} \| = \sqrt{(-4)^2 + 7^2} = \sqrt{16 + 49} = \sqrt{65} \simeq 8.1$
 $\| \vec{w} \| = \sqrt{(-5)^2 + 0^2} = \sqrt{25} = 5$
 ```
 
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:1-vect-ex20>`.
+```
+
 ```{admonition} Définition
 :class: note
 Un **vecteur unitaire** est un vecteur de norme 1.
@@ -1089,6 +1093,11 @@ Un **vecteur unitaire** est un vecteur de norme 1.
 
     Vérification:<br>
     $\|\vec{w}_{\text{unitaire}}\| = \sqrt{\left(\dfrac{3}{5}\right)^2 + \left(-\dfrac{4}{5}\right)^2} = \sqrt{\dfrac{9}{25} + \dfrac{16}{25}} = \sqrt{\dfrac{25}{25}}= \sqrt{1} = 1$
+```
+
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:1-vect-ex21>` et
+{numref}`exercice %s<exercice:1-vect-ex22>`.
 ```
 
 ````{admonition} Théorème
@@ -1142,6 +1151,15 @@ Soient deux points $A(3; 7)$ et $B(-4; 5)$.
 $M = \left (\dfrac{3 + (-4)}{2}; \dfrac{7 + 5}{2} \right) = (-\frac{1}{2}; 6)$
 ```
 
+```{container} frame noprint instructor
+-> {numref}`exercice %s<exercice:1-vect-ex23>`,
+{numref}`exercice %s<exercice:1-vect-ex24>`,
+{numref}`exercice %s<exercice:1-vect-ex25>`,
+{numref}`exercice %s<exercice:1-vect-ex26>`,
+{numref}`exercice %s<exercice:1-vect-ex27>`, et
+{numref}`exercice %s<exercice:1-vect-ex18>`.
+```
+
 <script type="module">
 const {attrs, initBoard, JXG, render} = await tdoc.import('jsxgraph.js');
 const battrs = [attrs.print, {
@@ -1186,625 +1204,374 @@ render.vect6 = el => {
     board.create('segment', [B, D], {dash: 2});
   });
 };
-
 </script>
 
-<!--
-````{admonition} Définition
-:class: note
-Soient les vecteurs $\vec{u}= \begin{pmatrix} u_1\\ u_2 \end{pmatrix}$ et
-$\vec{v}= \begin{pmatrix} v_1\\ v_2 \end{pmatrix}$. Le **déterminant** de
-$\vec{u}$ et $\vec{v}$ est le nombre réel
+{.page-break}
+## Exercices
 
-```{math}
-:class: align-center
-Det(\vec{u}, \vec{v}) = \begin{vmatrix} u_1 & v_1 \\ u_2 & v_2 \end{vmatrix} = u_1v_2 - u_2v_1
+### Exercice {num2}`exercice:1-vect-ex20`
+
+Soient les points $A(1;3)$, $B(-8;12)$ et $C(1;2)$. Calculez le périmètre du
+triangle $ABC$.
+
+```{block} solution
+$\|\overrightarrow{AB}\|=9 \sqrt{2}$, $\|\overrightarrow{BC}\|= \sqrt{181}$,
+$\|\overrightarrow{AC}\|=1$, $P\approx 27.18$
 ```
-````
 
-````{admonition} Théorème
-:class: note
-Soient deux vecteurs $\vec{u}$ et $\vec{v}$.
+### Exercice {num2}`exercice:1-vect-ex21`
 
-```{math}
-:class: align-center
- \vec{u} \text{ et } \vec{v} \text{ sont colinéaires } \iff Det(\vec{u}, \vec{v}) = 0
+Montrez que les vecteurs suivants sont des vecteurs unitaires.
+
+```{list-grid} 1fr 1fr 1fr
+- $\vec{a}=\begin{pmatrix} \frac{4}{5}\\ -\frac{3}{5} \end{pmatrix}$
+- $\vec{b}=\begin{pmatrix} -1 \\ 0 \end{pmatrix}$
+- $\vec{c}=\begin{pmatrix} -\frac{1}{2}\\ \frac{\sqrt{3}}{2} \end{pmatrix}$
 ```
-````
 
-`````{container} frame noprint
-# Exemple {num2}`exemple`
+```{block} solution
+$\|\vec{a}\|=\|\vec{b}\|=\|\vec{c}\|=1$
+```
+
+### Exercice {num2}`exercice:1-vect-ex22`
+
+Vérifiez si ces vecteurs sont unitaires, si ce n'est pas le cas, déterminez un
+vecteur unitaire qui correspond.
+
+```{list-grid} 1fr 1fr 1fr
+- $\vec{a}=\begin{pmatrix} 1\\ -1 \end{pmatrix}$
+- $\vec{b}=\begin{pmatrix} -5 \\ 0 \end{pmatrix}$
+- $\vec{c}=\begin{pmatrix} 4\\ -3 \end{pmatrix}$
+```
+
+```{block} solution
+$\vec{a_u}= \begin{pmatrix} \dfrac{\sqrt{2}}{2} \\ -\dfrac{\sqrt{2}}{2} \end{pmatrix}$,
+$\vec{b_u}= \begin{pmatrix} -1 \\ 0 \end{pmatrix}$ et
+$\vec{c_u}= \begin{pmatrix} \dfrac{4}{5} \\ -\dfrac{3}{5} \end{pmatrix}$
+```
+
+### Exercice {num2}`exercice:1-vect-ex23`
+
+Soient les points $A(-3;1)$ et $B(6;5)$, calculez les coordonnées du point $M$,
+milieu du segment $AB$.
+
+```{block} solution
+$M(\frac{3}{2};3)$
+```
+
+### Exercice {num2}`exercice:1-vect-ex24`
+
+Soient les points $A(-3;4)$, $B(5;-2)$ et $C(1;8)$.
 
 {.lower-alpha-paren}
-1.  ````{list-grid} 1fr 1fr
-    - Soient les vecteurs $\vec{u} = \begin{pmatrix} -3 \\2 \\ \end{pmatrix}$ et
-      $\vec{v} = \begin{pmatrix} 6 \\-4 \\ \end{pmatrix}$.
+1. Trouvez les coordonnées des milieux respectifs $A'$, $B'$ et $C'$ des
+    segments $BC$, $AC$ et $AB$.
+2. Calculez les composantes des vecteurs $\vec{AA'}$, $\vec{BB'}$ et $\vec{CC'}$.
+3. En déduire les composantes de la somme $\vec{AA'} + \vec{BB'} + \vec{CC'}$
 
-      $$Det(\vec{u}, \vec{v}) &= \begin{vmatrix} -3 & 6 \\ 2 & -4 \end{vmatrix} \\
-      &= -3 \cdot (-4) - 2 \cdot 6 = 12 - 12 = 0$$
-
-      $\vec{u}$ et $\vec{v}$ sont colinéaires.
-    - ```{jsxgraph} vecteurs3
-      :style: width: 80%;
-      ```
-    ````
-2.  ````{list-grid} 1fr 1fr
-    - Soient les vecteurs $\vec{u} = \begin{pmatrix} 1\\4 \\ \end{pmatrix}$ et
-      $\vec{v} = \begin{pmatrix} 5 \\2 \\ \end{pmatrix}$.
-
-      $$Det(\vec{u}, \vec{v}) &= \begin{vmatrix} 1 & 5 \\ 4 & 2 \end{vmatrix} \\
-      &= 1 \cdot 2 - 4 \cdot 5 = 2 - 20 =  -18 \neq 0$$
-
-      $\vec{u}$ et $\vec{v}$ ne sont pas colinéaires.
-    - ```{jsxgraph} vecteurs4
-      :style: width: 80%;
-      ```
-    ````
-`````
-
-```{container} frame noprint instructor
--> {numref}`exercice %s<exercice:2-vect-ex1>`
+```{block} solution
+{.lower-alpha-paren}
+1. $A'(3;3)$, $B'(-1;6)$ et $C'(1;1)$
+2. $\vec{AA'} = \begin{pmatrix} 6 \\ -1 \end{pmatrix}$,
+    $\vec{BB'} = \begin{pmatrix} -6 \\ 8 \end{pmatrix}$ et
+    $\vec{CC'} = \begin{pmatrix} 0 \\ -7 \end{pmatrix}$
+3. $\vec{AA'} + \vec{BB'} + \vec{CC'} = \begin{pmatrix} 0 \\ 0 \end{pmatrix}$
 ```
 
-```{admonition} Définition
-:class: note
-Un couple $(\vec{e_1}; \vec{e_2})$ constitué des vecteurs non colinéaires
-$\vec{e_1}$ et $\vec{e_2}$ est appelé une **base** du plan vectoriel.
-La base est dite **orthonormée** si les vecteurs $\vec{e_1}$ et $\vec{e_2}$ sont
-orthogonaux et ont la même norme.
+### Exercice {num2}`exercice:1-vect-ex25`
 
-Un repère du plan est un couple $(O,\vec{e_1},\vec{e_2})$, où $O$ est un point
-et $(\vec{e_1}; \vec{e_2})$ une base.
-Le repère est dit **orthonormé** si la base est orthonormée.
+Soient les points $A(3;2)$, $B(6;-1)$ et $C(\frac{17}{2};\frac{9}{2})$, montrez
+que le triangle $ABC$ est un triangle isocèle et calculez son aire.
+
+```{block} solution
+$\|\vec{AC}\|=\|\vec{BC}\| \neq \|\vec{AB}\|$, $A_{ABC}=12$
 ```
+
+### Exercice {num2}`exercice:1-vect-ex26`
+
+Soient les points $A(7;1)$, $B(5;5)$, $C(5;-3)$ et $M(2;1)$, montrez que les
+points $A$, $B$ et $C$ sont sur un cercle de centre $M$.
+
+```{block} solution
+$\|\vec{AM}\|=\|\vec{BM}\|=\|\vec{CM}\|$
+```
+
+{.avoid-break-inside}
+### Exercice {num2}`exercice:1-vect-ex27`
+
+La vitesse propre d'un avion volant à une hauteur constante est représenté par
+le vecteur $v_{avion} = \begin{pmatrix} 600 \\ 400 \end{pmatrix}$ où les
+composantes représentent la vitesse en km/h en direction des axes $x$ et $y$.
+
+{.lower-alpha-paren}
+1.  Représentez graphiquement ce vecteur.
+2.  Quelle est la vitesse de l'avion?
+3.  Plus tard, un vent turbulent influence la trajectoire et la vitessse de
+    l'avion. La vitesse du vent est représentée par le vecteur
+    $v_{vent} = \begin{pmatrix} 100 \\ -50 \end{pmatrix}$. Représentez
+    graphiquement $v_vent$ et $v_avion$ influencé par le vent.
+4.  Quelle est la vitesse de l'avion influencé par le vent?
+
+```{block} solution
+{.lower-alpha-paren}
+1. Comparez avec votre voisin.
+2. La vitesse de l'avion est de $721.11$ km/h.
+3. Comparez avec votre voisin.
+4. La vitesse de l'avion influencé par le vent est de $782.62$ km/h.
+```
+
+### Exercice {num2}`exercice:1-vect-ex28`
+
+Trouvez le(s) vecteur(s) $\vec{v}$ du plan dont la norme est égale à 4 et dont
+la première composante vaut le double de la deuxième.
+
+```{block} solution
+$\pm \begin{pmatrix} \dfrac{8}{\sqrt{5}} \\ \dfrac{4}{\sqrt{5}} \end{pmatrix}$
+```
+
+
+### Challenge
+
+Soient les points $A(4;-1)$ et $B(-5;11)$, déterminez tous les points qui sont
+sur la droite $AB$ et qui sont à distance $3$ du point $A$.
+
+```{solution}
+$P_1 \left(\dfrac{11}{5}; \dfrac{7}{5}\right)$ et
+$P_2 \left(\dfrac{29}{5}; -\dfrac{17}{5}\right)$
+```
+
+{.page-break}
+## Combinaison linéaire
 
 ````{admonition} Définition
 :class: note
-Tout vecteur $\vec{v}$ du plan peut être décomposé en deux **composantes**
-par rapport à la base $(\vec{e_1};\vec{e_2})$.
+Soient $n$ différents vecteurs $\vec{v_1}$, $\vec{v_2}$, $\vec{v_3}$, $\dots$,
+$\vec{v_n}$. Tout vecteur
 
 ```{math}
 :class: align-center
-\vec{v} = a \cdot \vec{e_1} + b \cdot \vec{e_2} = \begin{pmatrix} a\\ b\\ \end{pmatrix}
-```
-où $a$ et $b$ sont des nombres réels.
-````
-
-`````{container} frame
-### Exemple {num2}`exemple`
-
-$\vec{v} = 3 \cdot \vec{e_1} + 2 \cdot \vec{e_2} = \begin{pmatrix} 3\\ 2\\ \end{pmatrix}$
-
-````{list-grid} 1fr 1fr
-- # Base du plan
-  ```{jsxgraph} base
-  :style: width: 80%;
-  ```
-- # Base orthonormée du plan
-  ```{jsxgraph} baseOrthonormée
-  :style: width: 80%;
-  ```
-````
-`````
-
-<script type="module">
-const {attrs, initBoard, JXG, render} = await tdoc.import('jsxgraph.js');
-const battrs = [attrs.screen, attrs.nonInteractive, {
-  boundingBox: [-2, 4, 4, -2],
-  pan: {enabled: false}, zoom: {enabled: false}, showFullscreen: true,
-  axis: false, grid: false,
-  defaults: {
-    parallel: {strokeOpacity: 0.1},
-  },
-}];
-render.base = el => {
-  return initBoard(el, battrs, board => {
-    const incl = 6;
-    const Ox = board.create('axis', [[0, 0], [incl, 1]], {
-      ticks: {
-        drawLabels: false, insertTicks: false, ticksDistance: 0, minorTicks: 0,
-      },
-    });
-    const Oy = board.create('axis', [[0, 0], [1, incl]], {
-      ticks: {
-        drawLabels: false, insertTicks: false, ticksDistance: 0, minorTicks: 0},
-    });
-    const alpha = Math.atan(1/incl);
-    const beta = Math.PI/2 - alpha;
-    const a = 1;
-    const b = 1;
-    const e1 = [a * Math.cos(alpha), a * Math.sin(alpha)];
-    const e2 = [b * Math.cos(beta), b * Math.sin(beta)];
-
-    for (let i = -3; i < 5; i ++) {
-      board.create('parallel', [Ox, [e1[0] + i * e2[0], e1[1] + i * e2[1]]]);
-      board.create('parallel', [Oy, [i * e1[0] + e2[0], i * e1[1] +e2[1]]]);
-    }
-
-    board.create('arrow', [[0, 0], [e1[0],e1[1]]], {
-      name: `\\(\\vec{e_1}\\)`,
-      label: {position: '0.4fr right', offset: [0, -3]},
-    });
-    board.create('arrow', [[0,0], [e2[0], e2[1]]], {
-      name: `\\(\\vec{e_2}\\)`, label: {offset: [-3, 0]},
-    });
-    board.create('arrow', [[0,0], [3*e1[0]+2*e2[0], 3*e1[1]+2*e2[1]]], {
-      name: `\\(\\vec{v}\\)`,
-    });
-  });
-};
-</script>
-
-<script type="module">
-const {attrs, initBoard, JXG, render} = await tdoc.import('jsxgraph.js');
-const battrs = [attrs.screen, attrs.nonInteractive, {
-  boundingBox: [-2, 4, 4, -2],
-  pan: {enabled: false}, zoom: {enabled: false}, showFullscreen: true,
-  defaultAxes: {
-    x: {
-      withLabel: false,
-      ticks: {
-        drawLabels: false, insertTicks: false, ticksDistance: 1, minorTicks: 0,
-      },
-    },
-    y: {
-      withLabel: false,
-      ticks: {
-        drawLabels: false, insertTicks: false, ticksDistance: 1, minorTicks: 0,
-      },
-    },
-  },
-  defaults: {
-  },
-}];
-render.baseOrthonormée = el => {
-  return initBoard(el, battrs, board => {
-    board.create('arrow', [[0, 0], [1,0]], {
-      name: `\\(\\vec{e_1}\\)`,
-      label: {position: '0.5fr right', offset: [0, -3]},
-    });
-    board.create('arrow', [[0,0], [0,1]], {
-      name: `\\(\\vec{e_2}\\)`, label: {offset: [-3, 0]},
-    });
-    board.create('arrow', [[0,0], [3,2]], {name: `\\(\\vec{v}\\)`});
-  });
-};
-</script>
-
-````{admonition} Théorème
-:class: note
-Soient un repère $(O;\vec{e_1};\vec{e_2})$ du plan et deux points $A(a_1;a_2)$
-et $B(b_1;b_2)$. Les composantes du vecteur $\overrightarrow{AB}$ sont
-
-```{math}
-:class: align-center
-\overrightarrow{AB} = \overrightarrow{OB} - \overrightarrow{OA} =
-\begin{pmatrix} b_1\\ b_2\\ \end{pmatrix} - \begin{pmatrix} a_1\\ a_2\\ \end{pmatrix} &= \begin{pmatrix} b_1 - a_1\\ b_2 - a_2\\ \end{pmatrix}\\
-```
-````
-
-`````{container} frame noprint
-# Exemple {num2}`exemple`
-
-````{list-grid} 1fr 1fr
-- Soient les points $A(4;1)$ et $B(-2;3)$.
-
-  Les composantes des vecteurs positions de $A$ et $B$ sont:
-
-  $\overrightarrow{OA} = \begin{pmatrix} 4\\ 1\\ \end{pmatrix}$ et
-  $\overrightarrow{OB} = \begin{pmatrix} -2\\ 3\\ \end{pmatrix}$
-
-  Les composantes du vecteur $AB$ sont:
-  $$\overrightarrow{AB} &= \overrightarrow{OB} - \overrightarrow{OA}\\
-   &= \begin{pmatrix} -2\\ 3\\ \end{pmatrix} - \begin{pmatrix} 4\\ 1\\ \end{pmatrix} = \begin{pmatrix} -2 - 4\\ 3 - 1\\ \end{pmatrix} = \begin{pmatrix} -6\\ 2\\ \end{pmatrix}$$
-- ```{jsxgraph} composantes
-  :style: width: 80%;
-  ```
-````
-`````
-
-```{container} frame noprint instructor
--> {numref}`exercice %s<exercice:2-vect-ex2>`,
-{numref}`exercice %s<exercice:2-vect-ex3>` et
-{numref}`exercice %s<exercice:2-vect-ex4>`
+\vec{v}=a_1 \cdot \vec{v_1}+ a_2 \cdot \vec{v_2} + a_3 \cdot \vec{v_3} + \dots  + a_n \cdot \vec{v_n}
 ```
 
-````{admonition} Théorème
-:class: note
-Soient trois points $A$, $B$ et $C$ du plan.
-
-1.  $\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC} \quad$ (relation de Chasles)
-2.  $\overrightarrow{AB} = -\overrightarrow{BA}$
-3.  $\overrightarrow{AB} = \overrightarrow{AO} + \overrightarrow{OB} = \overrightarrow{OB} - \overrightarrow{OA}$
-````
-
-`````{container} frame noprint
-# Exemple {num2}`exemple`
-
-````{list-grid} 1fr 1fr 1fr
--   # $\overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC} \quad$
-    ```{jsxgraph} chasles
-    :style: width: 80%;
-    ```
--   # $\overrightarrow{AB} = -\overrightarrow{BA}$
-    ```{jsxgraph} oppose1
-    :style: width: 80%;
-    ```
--   # $\overrightarrow{AB} = \overrightarrow{AO} + \overrightarrow{OB}$
-    ```{jsxgraph} vecteur
-    :style: width: 80%;
-    ```
-````
-`````
-
-<script type="module">
-const {attrs, initBoard, JXG, render} = await tdoc.import('jsxgraph.js');
-const battrs = [attrs.screen, {
-  boundingBox: [-1, 8, 8, -1],
-  pan: {enabled: false}, zoom: {enabled: false}, showFullscreen: true,
-  axis: false,
-  defaultAxes: {
-    x: {
-      withLabel: false,
-      ticks: {
-        drawLabels: false, insertTicks: false, ticksDistance: 1, minorTicks: 0,
-      },
-    },
-    y: {
-      withlabel: false,
-      ticks: {
-        drawLabels: false, insertTicks: false, ticksDistance: 1, minorTicks: 0,
-      }
-    },
-  },
-  defaults: {
-    arrow: {
-      label: {position: '0.5fr left', distance: 1.2, },
-    },
-    point: {
-      withLabel: false, fixed: false, highlight: true,
-      size: 8, strokewidth: 0, fillOpacity: 0, highlightStrokeWidth: 0,
-      highlightFillOpacity: 0.7,
-    },
-  },
-}];
-render.composantes = el => {
-  return initBoard(el, [battrs, attrs.print, {
-    axis: true,
-    boundingBox: [-3, 4, 5, -1],
-  }],
-  board => {
-    const O = board.create('point', [0, 0], {
-      withLabel: true, name: `\\(O\\)`,
-      label: {offset: [-15, -12]},
-    });
-    const A = board.create('point', [4, 1], {
-      withLabel: true, name: `\\(A\\)`,
-    });
-    const B = board.create('point', [-2, 3], {
-      withLabel: true, name: `\\(B\\)`,
-    });
-    board.create('arrow', [O, A], {
-      name: `\\(\\overrightarrow{OA}\\)`,
-      label: {position: '0.5fr right', offset: [0, 0]},
-    });
-    board.create('arrow', [O, B], {
-      name: `\\(\\overrightarrow{OB}\\)`,
-      label: {offset: [-5, 0], position: '0.5fr left'}
-    });
-    board.create('arrow', [A, B], {
-      name: `\\(\\overrightarrow{AB}\\)`,
-      label: {offset: [0, 0], position: '0.5fr right'},
-    });
-  });
-};
-render.exOppose1 = el => {
-  return initBoard(el, [battrs, attrs.print, {
-    axis: true,
-    boundingBox: [-1, 4, 6, -4],
-  }],
-  board => {
-    const O = board.create('point', [0, 0], {
-      withLabel: true, name: `\\(O\\)`,
-      label: {offset: [-15, -12]},
-    });
-    const A = board.create('point', [4, -3], {
-      withLabel: true, name: `\\(A\\)`, label: {offset: [-12, -10]},
-    });
-    const B = board.create('point', [1, 3], {
-      withLabel: true, name: `\\(B\\)`, label: {offset: [-15, 5]},
-    });
-    const D = board.create('point', [5, 0]);
-    board.create('arrow', [D, B], {
-      name: `\\(-\\overrightarrow{OA}\\)`, dash: 3,
-      label: {position: '0.5fr right', offset: [0, 0]},
-    });
-    board.create('arrow', [A, D], {
-      name: `\\(\\overrightarrow{OB}\\)`, dash: 3,
-      label: {offset: [0, 0], position: '0.5fr right'}
-    });
-    board.create('arrow', [A, B], {
-      name: `\\(\\overrightarrow{AB}\\)`, strokeColor: JXG.palette.red,
-      label: {offset: [0, 0], position: '0.45fr left', strokeColor: JXG.palette.red},
-    });
-  });
-};
-render.exOppose2 = el => {
-  return initBoard(el, [battrs, attrs.print, {
-    axis: true,
-    boundingBox: [-1, 4, 6, -4],
-  }],
-  board => {
-    const O = board.create('point', [0, 0], {
-      withLabel: true, name: `\\(O\\)`,
-      label: {offset: [-15, -12]},
-    });
-    const A = board.create('point', [4, -3], {
-      withLabel: true, name: `\\(A\\)`, label: {offset: [-12, -10]},
-    });
-    const B = board.create('point', [1, 3], {
-      withLabel: true, name: `\\(B\\)`, label: {offset: [-15, 5]},
-    });
-    const D = board.create('point', [5, 0]);
-    board.create('arrow', [B, D], {
-      name: `\\(\\overrightarrow{OA}\\)`, dash: 3,
-      label: {position: '0.5fr left', offset: [0, 0],},
-    });
-    board.create('arrow', [D, A], {
-      name: `\\(-\\overrightarrow{OB}\\)`, dash: 3,
-      label: {offset: [0, 0], position: '0.5fr left',}
-    });
-    board.create('arrow', [B, A], {
-      name: `\\(\\overrightarrow{AB}\\)`, strokeColor: JXG.palette.red,
-      label: {offset: [0, 0], position: '0.55fr right', strokeColor: JXG.palette.red},
-    });
-  });
-};
-render.exChasles = el => {
-  return initBoard(el, [battrs, attrs.print, {
-    axis: true,
-    boundingBox: [-1, 5, 5, -4],
-  }],
-  board => {
-    const O = board.create('point', [0, 0], {
-      withLabel: true, name: `\\(O\\)`,
-      label: {offset: [-15, -12]},
-    });
-    const A = board.create('point', [4, -3], {
-      withLabel: true, name: `\\(A\\)`, label: {offset: [-12, -10]},
-    });
-    const B = board.create('point', [1, 3], {
-      withLabel: true, name: `\\(B\\)`, label: {offset: [-15, 5]},
-    });
-    const C = board.create('point', [2, 4], {
-      withLabel: true, name: `\\(C\\)`, label: {offset: [0, 5]},
-    });
-    board.create('arrow', [A, B], {
-      name: `\\(\\overrightarrow{AB}\\)`, dash: 3,
-      label: {position: '0.45fr left', offset: [0, 0],},
-    });
-    board.create('arrow', [B, C], {
-      name: `\\(\\overrightarrow{BC}\\)`, dash: 3,
-      label: {offset: [0, 0], position: '0.45fr left',}
-    });
-    board.create('arrow', [A, C], {
-      name: `\\(\\overrightarrow{AC}\\)`, strokeColor: JXG.palette.red,
-      label: {offset: [0, 0], position: '0.5fr right', strokeColor: JXG.palette.red},
-    });
-  });
-};
-render.chasles = el => {
-  return initBoard(el, battrs, board => {
-    const p1 = board.create('point', [0, 1]);
-    const p2 = board.create('point', [4, 7]);
-    const p3 = board.create('point', [6, 0]);
-    board.create('arrow', [p1, p2], {
-      name: `\\(\\overrightarrow{AB}\\)`, label: {offset: [0, 0]},
-    });
-    board.create('arrow', [p2, p3], {
-      name: `\\(\\overrightarrow{BC}\\)`, label: {offset: [0, 0]},
-    });
-    board.create('arrow', [p1, p3], {
-      name: `\\(\\overrightarrow{AC}\\)`, label: {offset: [0, 0]},
-    });
-  });
-};
-render.oppose1 = el => {
-  return initBoard(el, battrs, board => {
-    const p1 = board.create('point', [0, 3]);
-    const p2 = board.create('point', [6, 7]);
-    board.create('arrow', [p1, p2], {
-      name: `\\(\\overrightarrow{AB}\\)`, label: {offset: [0, 0]},
-    });
-    const d = [1, -2];
-    board.create('arrow', [() => [p2.X() + d[0], p2.Y() + d[1]],
-                           () => [p1.X() + d[0], p1.Y() + d[1]]], {
-      name: `\\(\\overrightarrow{BA}\\)`, label: {offset: [0, 0]},
-    });
-  });
-};
-render.vecteur = el => {
-  return initBoard(el, [battrs, {
-    axis: true,
-    defaults: {arrow: {label: {position: '0.5fr right'}}},
-  }], board => {
-    const p1 = board.create('point', [0, 0], {size: 0, fixed: true});
-    const p2 = board.create('point', [7, 1]);
-    const p3 = board.create('point', [3, 6]);
-    board.create('arrow', [p2, p1], {
-      name: `\\(\\overrightarrow{AO}\\)`, label: {offset: [0, 0]},
-    });
-    board.create('arrow', [p1, p3], {
-      name: `\\(\\overrightarrow{OB}\\)`, label: {offset: [0, 0]},
-    });
-    board.create('arrow', [p2, p3], {
-      name: `\\(\\overrightarrow{AB}\\)`, label: {offset: [0, 0]},
-    });
-  });
-};
-</script>
-
-`````{container} frame noprint
-# Exemple {num2}`exemple`
-
-Soient les points $A(4;-3)$, $B(1;3)$ et $C(2; 4)$.
-
-Les vecteurs positions sont:
-
-$\overrightarrow{OA} = \begin{pmatrix} 4\\ -3\\ \end{pmatrix}$,
-$\overrightarrow{OB} = \begin{pmatrix} 1\\ 3\\ \end{pmatrix}$ et
-$\overrightarrow{OC} = \begin{pmatrix} 2\\ 4\\ \end{pmatrix}$
-
-{.lower-alpha-paren}
-1.  $\overrightarrow{AB} = - \overrightarrow{BA}$
-
-    ````{list-grid} 1fr 1fr
-    -   $$\overrightarrow{AB} &= \overrightarrow{OB} - \overrightarrow{OA} \\
-        &= \begin{pmatrix} 1\\ 3\\ \end{pmatrix} - \begin{pmatrix} 4\\ -3\\ \end{pmatrix} = \begin{pmatrix} 1 - 4\\ 3 - (-3)\\ \end{pmatrix} = \begin{pmatrix} -3\\ 6\\ \end{pmatrix}$$
-
-    -   ```{jsxgraph} exOppose1
-        :style: width: 60%;
-        ```
-    -   $$\overrightarrow{BA} &= \overrightarrow{OA} - \overrightarrow{OB} \\
-        &= \begin{pmatrix} 4\\ -3\\ \end{pmatrix} - \begin{pmatrix} 1\\ 3\\ \end{pmatrix} = \begin{pmatrix} 4 - 1\\ -3 - 3\\ \end{pmatrix} = \begin{pmatrix} 3\\ -6\\ \end{pmatrix}$$
-    -   ```{jsxgraph} exOppose2
-        :style: width: 60%;
-        ```
-    ````
-
-2.  $\overrightarrow{AB} + \overrightarrow{BC} =  \overrightarrow{AC}$
-
-    ````{list-grid} 1fr 1fr
-    -   $$\overrightarrow{AB} + \overrightarrow{BC} &= \begin{pmatrix} -3\\ 6\\ \end{pmatrix} + \left(\begin{pmatrix} 2\\ 4\\ \end{pmatrix} - \begin{pmatrix} 1\\ 3\\ \end{pmatrix}\right)\\
-        &= \begin{pmatrix} -3\\ 6\\ \end{pmatrix} + \begin{pmatrix} 1\\ 1\\ \end{pmatrix} \\
-        &= \begin{pmatrix} -3 + 1\\ 6 + 1\\ \end{pmatrix} = \begin{pmatrix} -2\\ 7\\ \end{pmatrix}$$
-
-        $$\overrightarrow{AC} &= \overrightarrow{OC} - \overrightarrow{OA}\\
-         &= \begin{pmatrix} 2\\ 4\\ \end{pmatrix} - \begin{pmatrix} 4\\ -3\\ \end{pmatrix} = \begin{pmatrix} 2 - 4\\ 4 - (-3)\\ \end{pmatrix} = \begin{pmatrix} -2\\ 7\\ \end{pmatrix}$$
-
-    -   ```{jsxgraph} exChasles
-        :style: width: 60%;
-        ```
-    ````
-`````
-
-```{admonition} Définition
-:class: note
-La longueur d'un vecteur $\vec{v}$ est appelée la **norme** du vecteur
-$\vec{v}$, notée $\|\vec{v}\|$.
-```
-
-````{admonition} Théorème
-:class: note
-Soit $\vec{v} = \begin{pmatrix} v_1\\ v_2\\ \end{pmatrix}$.
-Dans un repère orthonormé,
-
-```{math}
-:class: align-center
-\| \vec{v} \| = \sqrt{v_1^2 + v_2^2}
-```
+construit à partir des ces $n$ vecteurs, où $a_1$, $a_2$, $a_3$, $\dots$, $a_n$
+sont des nombres réels, est appelé une **combinaison linéaire** des vecteurs
+$\vec{v_1}$, $\vec{v_2}$, $\vec{v_3}$, $\dots$, $\vec{v_n}$.
 ````
 
 ```{container} frame noprint
 # Exemple {num2}`exemple`
 
-Soit le vecteur $\vec{v} = \begin{pmatrix} -4\\ 7\\ \end{pmatrix}$
+{.lower-alpha-paren}
+1.  Soient $\vec{v_1}=\begin{pmatrix} 1 \\ 0 \end{pmatrix}$ et
+    $\vec{v_2}=\begin{pmatrix} 0 \\ 1 \end{pmatrix}$, déterminez $\vec{v}$ tel
+    que $\vec{v} = 3\vec{v_1} - 5\vec{v_2}$.
 
-$\| \vec{v} \| = \sqrt{(-4)^2 + 7^2} = \sqrt{16 + 49} = \sqrt{65} \simeq 8.1$
-```
+    $$\vec{v} &= 3\vec{v_1} - 5\vec{v_2}\\
+    &= 3 \cdot \begin{pmatrix} 1 \\ 0 \end{pmatrix} - 5 \cdot \begin{pmatrix} 0 \\ 1 \end{pmatrix} \\
+    &= \begin{pmatrix} 3 \\ 0 \end{pmatrix} - \begin{pmatrix} 0 \\ 5 \end{pmatrix} \\
+    &= \begin{pmatrix} 3 \\ -5 \end{pmatrix}$$
 
-```{container} frame noprint instructor
--> {numref}`exercice %s<exercice:2-vect-ex5>` et
-{numref}`exercice %s<exercice:2-vect-ex6>`
-```
+2.  Soient $\vec{v_1}=\begin{pmatrix} 3 \\ -5 \end{pmatrix}$ et
+    $\vec{v_2}=\begin{pmatrix} -4 \\ -1 \end{pmatrix}$, déterminez $\vec{v}$ tel
+    que $\vec{v} = 2\vec{v_1} + 3\vec{v_2}$.
 
-```{admonition} Définition
-:class: note
-Un **vecteur unitaire** est un vecteur de norme 1.
+    $$\vec{v} &= 2\vec{v_1} + 3\vec{v_2}\\
+    &= 2 \cdot \begin{pmatrix} 3 \\ -5 \end{pmatrix} + 3 \cdot \begin{pmatrix} -4 \\ -1 \end{pmatrix} \\
+    &= \begin{pmatrix} 6 \\ -10 \end{pmatrix} + \begin{pmatrix} -12 \\ -3 \end{pmatrix} \\
+    &= \begin{pmatrix} -6 \\ -13 \end{pmatrix}$$
 ```
 
 ```{container} frame noprint
 # Exemple {num2}`exemple`
 
-{.lower-alpha-paren}
-1.  Soient les vecteur $\vec{u} = \begin{pmatrix} 1\\ 0\\ \end{pmatrix}$,
-    $\vec{v} = \begin{pmatrix} \dfrac{1}{2}\\ \dfrac{\sqrt{3}}{2}\\ \end{pmatrix}$
-    et $\vec{w} = \begin{pmatrix} 3\\ 4\\ \end{pmatrix}$, lesquels sont unitaires?
+Soient $\vec{v}=\begin{pmatrix} 4 \\ 5 \end{pmatrix}$,
+$\vec{v_1}=\begin{pmatrix} 0 \\ 1 \end{pmatrix}$ et
+$\vec{v_2}=\begin{pmatrix} 3 \\ -2 \end{pmatrix}$, trouvez $a$ et $b$ tel
+que $\vec{v}$ soit une combinaison linéaire de $\vec{v_1}$ et $\vec{v_2}$.
 
-    $\vec{u}$ est un vecteur unitaire: $\| \vec{u} \| = \sqrt{1^2 + 0^2} = \sqrt{1} = 1$
+Il faut trouver $a$ et $b$ tel que:
 
-    $\vec{v}$ est un vecteur unitaire: $\|\vec{v}\| = \sqrt{\left(\dfrac{1}{2}\right)^2 + \left(\dfrac{\sqrt{3}}{2}\right)^2} = \sqrt{\dfrac{1}{4} + \dfrac{3}{4}} = \sqrt{\dfrac{4}{4}} = \sqrt{1} = 1$
+$\vec{v} = a \cdot \vec{v_1} + b \cdot \vec{v_2} \implies \begin{pmatrix} 4 \\ 5 \end{pmatrix} = a \cdot \begin{pmatrix} 0 \\ 1 \end{pmatrix} + b \cdot \begin{pmatrix} 3 \\ -2 \end{pmatrix} \implies \begin{pmatrix} 4 \\ 5 \end{pmatrix} = \begin{pmatrix} 0 \\ a \end{pmatrix} + \begin{pmatrix} 3b \\ -2b \end{pmatrix}$
 
-    $\vec{w}$ n'est pas un vecteur unitaire: $\|\vec{w}\| = \sqrt{3^2 + (-4)^2} = \sqrt{9 + 16} = \sqrt{25} = 5 \neq 1$
-2.  Comment rendre $\vec{w}$ unitaire?
+$\begin{cases}
+4 &= 3b \\
+5 &= a - 2b
+\end{cases}
+\implies b = \dfrac{4}{3}$
 
-    Il suffit de diviser chacune des composantes par sa norme.
+$5 = a - 2b \implies 5 = a - 2 \cdot \dfrac{4}{3} \implies 5 = a - \dfrac{8}{3} \implies a = 5 + \dfrac{8}{3} = \dfrac{23}{3}$
 
-    $\vec{w}_{\text{unitaire}} = \dfrac{1}{\|\vec{w}\|} \cdot \vec{w}= \dfrac{1}{5} \cdot \begin{pmatrix} 3\\ -4\\ \end{pmatrix}= \begin{pmatrix} \dfrac{3}{5}\\ -\dfrac{4}{5}\\ \end{pmatrix}$
-
-    Vérification:<br>
-    $\|\vec{w}_{\text{unitaire}}\| = \sqrt{\left(\dfrac{3}{5}\right)^2 + \left(-\dfrac{4}{5}\right)^2} = \sqrt{\dfrac{9}{25} + \dfrac{16}{25}} = \sqrt{\dfrac{25}{25}}= \sqrt{1} = 1$
-
+$\vec{v} = \dfrac{23}{3} \cdot \vec{v_1} + \dfrac{4}{3} \cdot \vec{v_2}$
 ```
 
 ```{container} frame noprint instructor
--> {numref}`exercice %s<exercice:2-vect-ex7>` et
-{numref}`exercice %s<exercice:2-vect-ex8>`
+-> {numref}`exercice %s<exercice:1-vect-ex29>`.
 ```
 
-````{admonition} Définition
+```{admonition} Définition
 :class: note
-Soient $\vec{u}$ et $\vec{v}$ des vecteurs dans un repère orthonormé du plan et
-$\lambda \in \mathbb{R}$.
-
-```{math}
-:class: align-center
-\vec{u} + \vec{v} &= \begin{pmatrix} u_1\\ u_2\\ \end{pmatrix} + \begin{pmatrix} v_1\\ v_2\\ \end{pmatrix} &&= \begin{pmatrix} u_1 + v_1\\ u_2 + v_2\\ \end{pmatrix}\\
-\lambda \cdot \vec{u} &= \lambda \cdot \begin{pmatrix} u_1\\ u_2\\ \end{pmatrix}
-&&= \begin{pmatrix} \lambda u_1\\ \lambda u_2\\ \end{pmatrix}
+Les vecteurs $\vec{v_1}$, $\vec{v_2}$, $\vec{v_3}$, $\dots$, $\vec{v_n}$ sont
+**linéairement dépendants** s'il est possible de représenter au moins un de ces
+vecteurs comme combinaison linéaire des autres. Si ceci n'est pas possible,
+alors les vecteurs sont **linéairement indépendants**.
 ```
+
+````{admonition} Théorème
+:class: note
+{.lower-alpha-paren}
+1.  $\vec{u}$ et $\vec{v}$ sont linéairement indépendants $\iff$ $\vec{u}$ et
+    $\vec{v}$ ne sont pas colinéaires $\iff Det(\vec{u}, \vec{v}) \neq 0$.
+2.  Un vecteur du plan peut toujours être représenté par une combinaison
+    linéaire de deux vecteurs linéairement indépendants.
 ````
 
 ```{container} frame noprint
-### Exemple {num2}`exemple`
+# Exemple {num2}`exemple`
 
-Soient les vecteur $\vec{u} = \begin{pmatrix} 4\\ -5\\ \end{pmatrix}$ et
-$\vec{v} = \begin{pmatrix} -2\\ -3\\ \end{pmatrix}$.
+Les vecteurs $\vec{v_1}$ et $\vec{v_2}$ sont-ils linéairement indépendants?
+Justifiez.
 
-$\vec{u} + \vec{v} = \begin{pmatrix} 4\\ -5\\ \end{pmatrix} + \begin{pmatrix} -2\\ -3\\ \end{pmatrix} = \begin{pmatrix} 4 + (-2)\\ -5 + (-3)\\ \end{pmatrix} = \begin{pmatrix} 2\\ -8\\ \end{pmatrix}$
+{.lower-alpha-paren}
+1.  Soient $\vec{v_1}=\begin{pmatrix} 3 \\ -5 \end{pmatrix}$,
+    $\vec{v_2}=\begin{pmatrix} -2 \\ \frac{10}{3} \end{pmatrix}$.
 
-$-2 \cdot \vec{u} = -2 \cdot \begin{pmatrix} 4\\ -5\\ \end{pmatrix} = \begin{pmatrix} -8\\ 10\\ \end{pmatrix}$
-```
+    $Det(\vec{v_1}, \vec{v_1}) = \begin{vmatrix} 3 & -2 \\ -5 & \frac{10}{3} \end{vmatrix} = 3 \cdot \dfrac{10}{3} - (-5) \cdot (-2) = 10 - 10 = 0$
 
-```{admonition} Propriétés de l'addition vectorielle
-:class: note
-Soient $\vec{u}$, $\vec{v}$ et $\vec{w}$ des vecteurs.
+    $\iff$ $\vec{v_1}$ et $\vec{v_2}$ sont colinéaires $\iff$
+    $\vec{v_1}$ et $\vec{v_2}$ sont linéairement dépendants.
+2.  Soient $\vec{v_1}=\begin{pmatrix} 4 \\ -5 \end{pmatrix}$,
+    $\vec{v_2}=\begin{pmatrix} 1 \\ 2 \end{pmatrix}$.
 
-1.  $\vec{u} + \vec{v} = \vec{v} + \vec{u}$
-2.  $\vec{u} + \vec{0} = \vec{0} + \vec{u} = \vec{u}$
-3.  $\vec{u} + (-\vec{u}) = \vec{0}$
-4.  $\big( \vec{u} + \vec{v} \big) + \vec{w} = \vec{u} + \big( \vec{v} + \vec{w} \big)$
-```
+    $Det(\vec{v_1}, \vec{v_1}) = \begin{vmatrix} 4 & 1 \\ -5 & 2 \end{vmatrix} = 4 \cdot 2 - (-5) \cdot 1 = 8 + 5 = 13 \neq 0$
 
-```{admonition} Propriétés de la multiplication par un scalaire
-:class: note
-Soient $\vec{u}$ et $\vec{v}$ des vecteurs, $\lambda$ et $\mu \in \mathbb{R}$.
-
-1.  $\lambda \cdot (\vec{u} + \vec{v}) = \lambda \cdot\vec{u} + \lambda \cdot\vec{v}$
-2.  $(\lambda + \mu) \cdot \vec{u} = \lambda \cdot \vec{u} + \mu \cdot \vec{u}$
-3.  $\lambda \cdot (\mu\vec{u}) =  (\lambda \mu) \cdot \vec{u}$
-4.  $1 \cdot \vec{u} = \vec{u} \quad$ et $\quad(-1) \cdot \vec{u} = -\vec{u}$
-5.  $\lambda \cdot (-\vec{u}) = (-\lambda) \cdot \vec{u} = -(\lambda \vec{u})$
-6.  $0 \cdot \vec{u} = \vec{0}$
-7.  $\lambda \cdot \vec{0} = \vec{0}$
+    $\iff$ $\vec{v_1}$ et $\vec{v_2}$ ne sont pas colinéaires $\iff$
+    $\vec{v_1}$ et $\vec{v_2}$ sont linéairement indépendants.
 ```
 
 ```{container} frame noprint instructor
--> {numref}`exercice %s<exercice:1-vect-ex1>`.
+-> {numref}`exercice %s<exercice:1-vect-ex30>`,
+{numref}`exercice %s<exercice:1-vect-ex31>`,
+{numref}`exercice %s<exercice:1-vect-ex32>`,
+{numref}`exercice %s<exercice:1-vect-ex33>` et
+{numref}`exercice %s<exercice:1-vect-ex34>`.
 ```
- -->
+
+{.page-break}
+## Exercices
+
+### Exercice {num2}`exercice:1-vect-ex29`
+
+Déterminez la combinaison linéaire $\vec{v}=a \cdot \begin{pmatrix} 2 \\ 4 \end{pmatrix} + b \cdot \begin{pmatrix} -6 \\ 3 \end{pmatrix}$.
+
+{.lower-alpha-paren .columns-2}
+1. Si $a=2$ et $b=-5$
+2. Si $a=-1.5$ et $b=4$
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1. $\vec{v}= \begin{pmatrix} 34 \\ -7 \end{pmatrix}$
+2. $\vec{v}= \begin{pmatrix} -27 \\ 6 \end{pmatrix}$
+```
+
+### Exercice {num2}`exercice:1-vect-ex30`
+
+Déterminez si les vecteurs $\vec{u}$ et $\vec{v}$ sont linéairement dépendants
+ou indépendants.
+
+{.lower-alpha-paren .columns-2}
+1. $\vec{u} = \begin{pmatrix} 3 \\ 9 \end{pmatrix}$,
+    $\vec{v} = \begin{pmatrix} -1 \\ -3 \end{pmatrix}$
+2. $\vec{u} = \begin{pmatrix} 2 \\ -1 \end{pmatrix}$,
+    $\vec{v} = \begin{pmatrix} 1 \\ -2 \end{pmatrix}$
+
+```{block} solution
+{.lower-alpha-paren .columns-2}
+1. linéairement dépendants
+2. linéairement indépendants
+```
+
+### Exercice {num2}`exercice:1-vect-ex31`
+
+Déterminez la combinaison linéaire des vecteurs
+$\vec{v_1}=\begin{pmatrix} 3 \\ -5 \end{pmatrix}$
+et $\vec{v_2}=\begin{pmatrix} -2 \\ 1 \end{pmatrix}$ pour obtenir
+
+{.lower-alpha-paren .columns-3}
+1. $\vec{v}=\begin{pmatrix} -30 \\ 36 \end{pmatrix}$
+2. $\vec{v}=\begin{pmatrix} 16 \\ -22 \end{pmatrix}$
+3. $\vec{v}=\begin{pmatrix} -1 \\ 4 \end{pmatrix}$
+
+```{block} solution
+{.lower-alpha-paren .columns-3}
+1. $\vec{v}=-6 \cdot \vec{v_1} +6 \cdot \vec{v_2}$
+2. $\vec{v}=4 \cdot \vec{v_1} -2 \cdot \vec{v_2}$
+3. $\vec{v}=-1 \cdot \vec{v_1} -1 \cdot \vec{v_2}$
+```
+
+### Exercice {num2}`exercice:1-vect-ex32`
+
+Construisez ci-dessous les vecteurs $\vec{v}$ et $\vec{w}$ définis par la
+combinaisons linéaires suivantes:
+
+```{list-grid} 1fr 1fr
+- $\vec{v} = 3\vec{a}- \dfrac{3}{2}\vec{b}$
+- $\vec{w}=2\vec{a}+\vec{b}$
+```
+
+```{figure} images/combinaison1.png
+:width: 70%
+```
+
+Exprimez ensuite les vecteurs $\vec{a}$ et $\vec{b}$ comme combinaisons linéaires
+des vecteurs $\vec{v}$ et $\vec{w}$.
+
+```{block} solution
+$\vec{a}= \dfrac{1}{6}\vec{v} + \dfrac{1}{4}\vec{w}$ et $\vec{b}= -\dfrac{1}{3}\vec{v} + \dfrac{1}{2}\vec{w}$
+```
+
+### Exercice {num2}`exercice:1-vect-ex33`
+
+Les vecteurs $\vec{a}$, $\vec{b}$, $\vec{c}$ et $\vec{d}$ sont donnés.
+
+{.lower-alpha-paren}
+ 1. Exprimez $\vec{c}$ puis $\vec{d}$ comme combinaison linéaire de $\vec{a}$ et
+    $\vec{b}$.
+ 2. Soit le vecteur $\vec{x} = -\dfrac{1}{2}\vec{c} - 5 \vec{d}$, exprimer $\vec{x}$
+    comme combinaison linéaire de $\vec{a}$ et $\vec{b}$.
+
+```{figure} images/combinaison2.png
+:width: 70%
+```
+
+```{block} solution
+{.lower-alpha-paren}
+1. $\vec{c}= 6\vec{a} - 2\vec{b}$ et $\vec{d}= -\vec{a} - \vec{b}$
+2. $\vec{x}= 2\vec{a} + 6\vec{b}$
+```
+
+### Exercice {num2}`exercice:1-vect-ex34`
+
+```{figure} images/combinaison3.png
+:width: 70%
+```
+
+{.lower-alpha-paren}
+ 1. Si possible, déterminez graphiquement les vecteurs $\vec{v_1}$,
+    $\vec{v_2}$, $\vec{v_3}$ et $\vec{v_4}$ comme combinaison linéaire de
+    $\vec{a}$ et $\vec{b}$.
+ 2. Déterminez algébriquement les vecteurs $\vec{v_1}$, $\vec{v_2}$,
+    $\vec{v_3}$ et $\vec{v_4}$ comme combinaison linéaire de $\vec{a}$ et
+    $\vec{b}$.
 
 
+````{block} solution
+```{list-grid} 1fr 1fr 1fr 1fr
+- $\vec{v_1} = 3\vec{a} + \vec{b}$
+- $\vec{v_2} = 2\vec{a} - 3\vec{b}$
+- $\vec{v_3} = -\dfrac{14}{5}\vec{a} + -\dfrac{2}{5}\vec{b}$
+- $\vec{v_4} = -2\vec{a} + \vec{b}$
+```
+````
 
 ## Solutions
 
