@@ -57,6 +57,8 @@ class PnmRunner extends Runner {
         }
     }
 
+    get safe() { return true; }
+
     async run(run_id) {
         this.replaceOutputs();
         const blocks = [];
